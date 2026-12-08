@@ -1,39 +1,27 @@
 # Parallax daily report
-_Generated 2026-12-08 01:45 UTC. Text-observable signals only — no intent or
+_Generated 2026-12-08 18:01 UTC. Text-observable signals only — no intent or
 coordination claims can be drawn from headline statistics._
 
-## Nipah virus: Telangana on high alert
-Covered by 14 outlets · framing divergence 0.38
-- Same actors, different labels: attack, operation
-- Reaction vocabulary present: backlash, demands, protests, strikes
+## Examining India’s Q2 GDP growth
+Covered by 13 outlets · framing divergence 0.07
+- Reaction vocabulary present: backlash, demands, protests
 
 **Factual record** (corroboration-tiered — agreement is a weight, not verified truth):
-- `corroborated` 2024-04-23T06:16 — img align left alt _(India Today, Moneycontrol)_
-- `corroborated` 2024-04-23T06:16 — border 0 height _(India Today, Moneycontrol)_
-- `corroborated` 2026-11-16T08:13 — prime minister narendra modi _(BBC (India desk), News18)_
-- `corroborated` 2026-12-07T02:57 — a href https www _(Dawn (Pakistan), India Today)_
-- `corroborated` 2026-12-07T11:35 — nipah virus telangana _(Business Line (The Hindu), Scroll.in)_
-- `corroborated` 2026-12-07T11:59 — muted in tamil film _(India Today, News18)_
-- `corroborated` 2026-12-07T12:33 — americas ceo john walsh over undisclosed relationship with employee _(India Today, The Hindu)_
-- `corroborated` 2026-12-07T13:04 — amendment bill 2026 _(News18, The Hindu)_
-- `corroborated` 2026-12-07T14:26 — two suspected nipah _(Telangana Today, The Hindu)_
-- `corroborated` 2026-12-07T14:36 — pradesh assembly ratifies _(News18, The Hindu)_
-- `corroborated` 2026-12-07T15:11 — 1 lakh crore in telangana _(Business Line (The Hindu), Telangana Today)_
-- `corroborated` 2026-12-07T15:11 — 1 lakh crore investment _(Business Line (The Hindu), Telangana Today)_
-- `corroborated` 2026-12-07T15:11 — 1 5 gw _(Business Line (The Hindu), Telangana Today)_
-- `corroborated` 2026-12-07T15:29 — nvidia ceo jensen huang's _(Business Line (The Hindu), News18)_
-- `corroborated` 2026-12-07T16:47 — telangana global summit _(News18, Telangana Today)_
-- `corroborated` 2026-12-07T17:12 — for december 8 2026 _(Business Line (The Hindu), Hindustan Times)_
-- `corroborated` 2026-12-07T18:31 — accenture fires americas ceo _(Al Jazeera (South Asia), The Hindu)_
-- `corroborated` 2026-12-07T20:10 — subway killing of chinese chef _(Hindustan Times, The Hindu)_
-- `corroborated` 2026-12-07T21:09 — women s reservation _(The Hindu, Times of India)_
-- `corroborated` 2026-12-07T22:17 — roman space telescope _(Al Jazeera (South Asia), The Hindu)_
-- `corroborated` 2026-12-07T22:50 — women s quota _(The Hindu, Times of India)_
-- `corroborated` 2026-12-07T23:00 — today december 8 2026 _(Hindustan Times, Times of India)_
-- `corroborated` 2026-12-08T00:05 — teens charged with murder _(NDTV, Times of India)_
-- `corroborated` 2026-12-08T00:32 — day 4 shraddha _(India Today, Times of India)_
-- `corroborated` 2026-12-08T00:45 — home minister amit shah's _(India Today, NDTV)_
-- `discrepancy` “…crore” — Times of India: 6, News18: 40
+- `corroborated` 2026-12-07T05:57 — priyanka gandhi's son raihan vadra _(India Today, LiveMint)_
+- `corroborated` 2026-12-07T05:57 — a href https www _(Dawn (Pakistan), India Today)_
+- `corroborated` 2026-12-08T01:17 — ncp sp spokesperson anish gawande _(Scroll.in, The Hindu)_
+- `corroborated` 2026-12-08T11:57 — defending champion d gukesh _(NDTV, Times of India)_
+- `corroborated` 2026-12-08T13:23 — former ncp sp spokesperson _(News18, The Hindu)_
+- `corroborated` 2026-12-08T13:38 — racist remarks during _(India Today, News18)_
+- `corroborated` 2026-12-08T15:51 — 26 11 mastermind hafiz saeed _(India Today, News18)_
+- `corroborated` 2026-12-08T16:00 — nia court declares _(Hindustan Times, News18)_
+- `corroborated` 2026-12-08T16:38 — lakhvi 5 others _(India Today, News18)_
+- `corroborated` 2026-12-08T17:05 — and sin city dies at 69 _(Hindustan Times, India Today)_
+- `corroborated` 2026-12-08T17:08 — against javokhir sindarov in game _(Hindustan Times, Times of India)_
+- `corroborated` 2026-12-08T17:08 — of the world chess championship _(Hindustan Times, Times of India)_
+- `corroborated` 2026-12-08T17:25 — gukesh in game 12 _(India Today, The Hindu)_
+- `discrepancy` “…href https” — India Today: 69, Dawn (Pakistan): 79
+- `discrepancy` “…world” — Times of India: 12, Hindustan Times: 11
 
 **Consequences (as reported — what started, not who arranged it):**
 - protest — first seen 2026-07-21T08:59, reported by The Hindu, Scroll.in, Telangana Today, Times of India, BBC (India desk), LiveMint, India Today, Hindustan Times, NDTV, News18, Dawn (Pakistan), Al Jazeera (South Asia), Business Line (The Hindu), The News Minute, Onmanorama (Kerala), ABP News, Deccan Chronicle
@@ -63,201 +51,101 @@ Covered by 14 outlets · framing divergence 0.38
 
 | Outlet | Owner | Headline | Loaded terms |
 |---|---|---|---|
-| The Hindu | Kasturi & Sons (The Hindu Group) | Subway killing of Chinese chef sparks anger in New York and Beijing | — |
-| The Hindu | Kasturi & Sons (The Hindu Group) | A 17-year-old indicted on murder charges over Chinese chef’s death by assault in NYC subway | minimizing: only; militarized: assault |
-| Times of India | Bennett, Coleman & Co. (Times Group) | 3 NYC teens charged with murder after Chinese immigrant's death, China reacts | — |
-| Hindustan Times | HT Media (Birla family) | 17-year-old charged with murder in subway killing of Chinese chef | — |
-| NDTV | Adani Group (AMG Media Networks) | New York City Teens Charged With Murder In Killing Of Chinese Chef | — |
-| News18 | Network18 / Reliance Industries | 4-Year-Old Boy Mauled By Stray Dogs While Playing Outside Home In Maharashtra's Beed \| Video | — |
-| News18 | Network18 / Reliance Industries | TMC Rajya Sabha MP Nadimul Haque Arrested By ED, Derek O'Brien Says He Voted Against Delimitatiom | minimizing: alleged |
-| India Today | Living Media (India Today Group) | Teen who stomped on Chinese chef in NYC subway, killing him, faces murder charge | — |
-| India Today | Living Media (India Today Group) | Stay humble, focus on cricket: Home minister Amit Shah's advice to Sooryavanshi | — |
-| India Today | Living Media (India Today Group) | Bromance over? Trump refuses to take Netanyahu's call, makes dismissive gesture | — |
-| India Today | Living Media (India Today Group) | Actor Kani Kusruti flags caste bias in Malayalam cinema, credits women's film body | — |
-| India Today | Living Media (India Today Group) | Two dead amid suspected Nipah outbreak in Telangana, 50 contacts traced | — |
-| India Today | Living Media (India Today Group) | Maatrubhumi vs Eetha Day 4: Shraddha film scores, Salman's slips on first Monday | — |
-| India Today | Living Media (India Today Group) | Gukesh rages against the dying light, refuses to let his crown slip away | — |
-| India Today | Living Media (India Today Group) | No US probe against Jensen Huang, says Vance as Nvidia faces congressional scrutiny | — |
-| India Today | Living Media (India Today Group) | Nvidia lawyer's transcript reveals Huang knew of Megaspeed blacklist, US didn't | — |
-| Telangana Today | Telangana Publications | Telangana forms six committees to tackle suspected Nipah cases | — |
-| Telangana Today | Telangana Publications | Two suspected Nipah virus deaths in Telangana; Central team deployed | — |
-| BBC (India desk) | BBC (UK public corporation) | The air in our city is now so toxic, we limit our three-year-old's time outside | — |
-| Al Jazeera (South Asia) | Al Jazeera Media Network (Qatar state-funded) | Murderer swaps places with daughter to escape Belgian prison | — |
-| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | Israeli prime ministerial hopeful Eisenkot open to attacking Iran, party says | — |
-| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | Eisenkot announces new Israeli govt, set to unseat Netanyahu | — |
-| The Hindu | Kasturi & Sons (The Hindu Group) | Morning Digest: India, EU to sign free trade pact during Modi’s visit to Brussels; Telangana steps up alert after two suspected Nipah deaths; and more | — |
-| The Hindu | Kasturi & Sons (The Hindu Group) | 350 under surveillance after two suspected Nipah deaths in Telangana’s Jagtial district | — |
-| The Hindu | Kasturi & Sons (The Hindu Group) | World chess championship: Gukesh finds the winning move | — |
-| The Hindu | Kasturi & Sons (The Hindu Group) | Gukesh strikes back, cuts Sindarov's lead to 6-5 in World Championship \| Highlights | — |
-| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | Nipah virus: Telangana on high alert | — |
-| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | Centre deploys national outbreak team, mobile BSL-3 lab as Nipah cases reported in Telangana | — |
-| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | FM Sitharaman terms Nvidia CEO Jensen Huang's reinstatement a 'serious governance issue' | — |
-| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | After Lok Sabha, now expand the Rajya Sabha | — |
-| Times of India | Bennett, Coleman & Co. (Times Group) | 'Eetha' box office collection day 4: Shraddha Kapoor's film collects Rs 6 cr on Monday; earnings drop 53.8% | — |
-| Hindustan Times | HT Media (Birla family) | JD Vance says Nvidia CEO Jensen Huang is not under investigation amid China chip row | — |
-| Hindustan Times | HT Media (Birla family) | Nvidia lawyer's testimony contradicts CEO Jensen Huang's account of Megaspeed chip ban | — |
-| Hindustan Times | HT Media (Birla family) | Trump snubbed Netanyahu’s phone call last week amid push for fresh Iran strikes: Report | — |
-| Hindustan Times | HT Media (Birla family) | Nvidia CEO Jensen Huang set for fresh congressional grilling as lawmakers raise national security concerns | minimizing: alleged |
-| LiveMint | HT Media (Birla family) | ‘Very dangerous’: Jensen Huang ‘certainly didn’t tell us the whole truth,’ says Moolenaar on links with ‘Chinese spy’ | — |
-| LiveMint | HT Media (Birla family) | Who is Gadi Eisenkot? Meet former IDF chief of staff who is set to form the government, oust Netanyahu | militarized: war |
-| NDTV | Adani Group (AMG Media Networks) | Asian Markets Today: Nikkei, Kospi Fall As Nvidia Concerns Rattle Stocks | — |
-| NDTV | Adani Group (AMG Media Networks) | Maatrubhumi Box Office Day 4: Salman Film Slows Down, Sees Nearly 70% Drop | militarized: war, clash |
-| NDTV | Adani Group (AMG Media Networks) | "Stay Humble": Home Minister Amit Shah's Message To Vaibhav Sooryavanshi | — |
-| News18 | Network18 / Reliance Industries | BREAKING: ED Arrests TMC MP Nadimul Haque In Hawala Case \| 4-Day Custody Sparks Political Storm | minimizing: alleged |
-| News18 | Network18 / Reliance Industries | Nipah Alert In Telangana: Two Dead, Contaminated Toddy Suspected To Be Source | — |
-| News18 | Network18 / Reliance Industries | 'Serious Governance Issue': Nirmala Reacts To Nvidia CEO Jensen Huang's Removal And Reinstatement | — |
-| News18 | Network18 / Reliance Industries | G20 In US, Mega EU Trade Deal In Brussels: PM Modi Set For 4-Nation Tour From December 10-17 | — |
-| News18 | Network18 / Reliance Industries | PM Modi's Canada Visit: Can India Reset Ties And Unlock $70 Billion Trade? \| The 5PM Brief | — |
-| News18 | Network18 / Reliance Industries | Top BJP Sources: No Cabinet Reshuffle Likely Before 2027, Despite Speculation | — |
-| India Today | Living Media (India Today Group) | Two dead amid suspected Nipah outbreak in Telangana, 50 contacts traced | — |
-| India Today | Living Media (India Today Group) | Gukesh rages against the dying light, refuses to let his crown slip away | — |
-| India Today | Living Media (India Today Group) | Navjot Kaur Sidhu eyes Amritsar East, says party's vision will decide alliance | — |
-| India Today | Living Media (India Today Group) | Ambedkar muted in Tamil film. Why even Dalit parties are divided over CBFC's move | — |
-| India Today | Living Media (India Today Group) | What is Katha politics? Inside UP strongmen's new playbook for 2027 Assembly polls | — |
-| India Today | Living Media (India Today Group) | Mobile in one hand and one on steering, Indians must be forced to buy automatic cars | — |
-| India Today | Living Media (India Today Group) | Beyond breaking news, our focus is on impact that drives change: Kalli Purie at Agenda AajTak | — |
+| The Hindu | Kasturi & Sons (The Hindu Group) | Gondola snag leaves over 100 tourists stuck in cabins in Gulmarg | — |
+| News18 | Network18 / Reliance Industries | Gulmarg Gondola Scare: Over 100 Tourists Rescued After Getting Stuck Mid-Air | — |
+| India Today | Living Media (India Today Group) | Scare on Gulmarg Gondola after tech fault, videos capture rescue in pitch darkness | — |
+| India Today | Living Media (India Today Group) | Nobody in country will have access to drugs by 2029: Amit Shah's big promise | — |
+| India Today | Living Media (India Today Group) | Anthropic offering Indians up to Rs 7.7 crore for AI research role, H-1B sponsorship possible | — |
+| India Today | Living Media (India Today Group) | Frank Miller, legendary comic book writer behind Batman and Sin City, dies at 69 | — |
+| India Today | Living Media (India Today Group) | Aaiye na hamra Bihar me: Minister woos Nikhil Kamath as he abandons Goa dream | — |
+| India Today | Living Media (India Today Group) | Delhi rejects Dhaka's drone intrusion claim, says birds can be mistaken for UAVs | minimizing: alleged |
+| India Today | Living Media (India Today Group) | IAF's 2nd oldest surviving officer turned 103: Group Captain Vidya Rattan's story | — |
 | India Today | Living Media (India Today Group) | From Jan 1, WhatsApp to automatically log out Indian users due to SIM binding | — |
-| India Today | Living Media (India Today Group) | Serious governance issue: FM Sitharaman on Nvidia's handling of Jensen Huang saga | — |
-| India Today | Living Media (India Today Group) | RSS at 101: Setting new agendas a year after the centenary | — |
-| India Today | Living Media (India Today Group) | How BJP govt in Odisha faces a political test over Simulia hooch deaths | — |
-| India Today | Living Media (India Today Group) | From Bihar's 'Beti No. 1' to 'hurt' daughter: Why Rohini Acharya has spoken out | — |
-| India Today | Living Media (India Today Group) | When Mokama MLA Anant Singh surrendered his freedom, not 'Chhote Sarkar' swag | — |
-| India Today | Living Media (India Today Group) | Court rap forces new Gujarat norms on missing adults | — |
-| India Today | Living Media (India Today Group) | Yash's Rs 3,100-crore club: Ramayana records that make him a box-office giant | — |
-| India Today | Living Media (India Today Group) | IAF lent DRDO Tejas plane to test indigenous Kaveri jet engine: Air Force chief | — |
-| India Today | Living Media (India Today Group) | Nvidia board sued for reinstating Jensen Huang before affair probe was over | — |
-| India Today | Living Media (India Today Group) | He looks like Hitler, hails him. Germany just jailed him | minimizing: just |
-| India Today | Living Media (India Today Group) | What is Katha politics? Inside UP strongmen's new playbook for 2027 Assembly polls | — |
-| India Today | Living Media (India Today Group) | Maatrubhumi vs Eetha Day 4: Shraddha film scores, Salman's slips on first Monday | — |
-| India Today | Living Media (India Today Group) | Stay humble, focus on cricket: Home minister Amit Shah's advice to Sooryavanshi | — |
-| India Today | Living Media (India Today Group) | No US probe against Jensen Huang, says Vance as Nvidia faces congressional scrutiny | — |
 | India Today | Living Media (India Today Group) | Priyanka Gandhi's son Raihan Vadra, fiancee Aviva likely to marry on Feb 15 | — |
-| India Today | Living Media (India Today Group) | 300 million stars in one frame: Nasa's new telescope reveals Milky Way's heart | — |
-| India Today | Living Media (India Today Group) | Pak's Tajdar-e-Haram at Telangana govt summit triggers both Muslims, Hindu outfits | — |
-| India Today | Living Media (India Today Group) | Nvidia lawyer's transcript reveals Huang knew of Megaspeed blacklist, US didn't | — |
-| India Today | Living Media (India Today Group) | After 23 years in jail, tandoor murder convict marries old acquaintance at 64 | — |
-| India Today | Living Media (India Today Group) | Cheetah, 3 cubs missing at Kuno National ParK; another female adopts rescued cub | — |
-| India Today | Living Media (India Today Group) | Woman introduces newborn to uncles while breastfeeding, video sparks debate | — |
-| India Today | Living Media (India Today Group) | Accenture sacks Americas CEO John Walsh over undisclosed relationship with employee | — |
-| India Today | Living Media (India Today Group) | BJP's UP hat-trick strategy: 40 leaders deployed across 80 Lok Sabha seats | — |
-| Scroll.in | Scroll Media (independent) | Nipah virus: Telangana issues advisory after reports of illness in Jagtial district | — |
-| Telangana Today | Telangana Publications | Revanth Reddy announces Telangana Global Summit dates for June 2027 | — |
-| Telangana Today | Telangana Publications | Poor arrangements, coordination issues mar first day of Telangana Global Summit | — |
-| Telangana Today | Telangana Publications | Adani Group Announces Rs.1 Lakh Crore Investment in Telangana Data Centres | — |
-| Telangana Today | Telangana Publications | Rahul takes on Centre as Revanth praises BJP government for support | — |
-| BBC (India desk) | BBC (UK public corporation) | Prince and Princess of Wales play street cricket in Mumbai | — |
-| Al Jazeera (South Asia) | Al Jazeera Media Network (Qatar state-funded) | NASA reveals breathtaking first images from Roman Space Telescope | — |
-| Al Jazeera (South Asia) | Al Jazeera Media Network (Qatar state-funded) | Nvidia investor sues board for damage caused by rehiring Huang | — |
-| Al Jazeera (South Asia) | Al Jazeera Media Network (Qatar state-funded) | Accenture fires Americas CEO over undisclosed employee relationship | — |
-| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | Nasa to unveil first images from new wide-eyed space telescope | — |
-| The Hindu | Kasturi & Sons (The Hindu Group) | Accenture fires Americas CEO John Walsh over undisclosed relationship with employee | — |
-| The Hindu | Kasturi & Sons (The Hindu Group) | First pictures from NASA’s Roman Space Telescope reveal the vast beauty of the universe | — |
-| The Hindu | Kasturi & Sons (The Hindu Group) | Madhya Pradesh Assembly ratifies Constitution (132nd Amendment) Bill, 2026 | — |
-| The Hindu | Kasturi & Sons (The Hindu Group) | Tejashwi should have apologised in Assembly: Rohini Acharya on RJD MPs supporting delimitation bill | — |
-| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | Telangana lands ₹1 lakh crore investment at ITGS 2026, vows protection of projects | — |
-| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | Adani Group to invest ₹1 lakh crore in Telangana data centres | — |
-| Times of India | Bennett, Coleman & Co. (Times Group) | 'Mayan - Beyond The Shadows' vs 'Many Many Happy Returns' box office: Jayasurya's film records Rs 18 cr India net in 5 days; Kalidas Jayaram's movie earns Rs 62 lakh worldwide | — |
-| Times of India | Bennett, Coleman & Co. (Times Group) | 'Alias Rukmini' vs 'Train' box office collection day 4: Nithiin's film stays ahead of Vijay Sethupathi starrer; both releases face Monday slowdown; Mysskin's film collects Rs 7.23 cr India net | — |
-| Times of India | Bennett, Coleman & Co. (Times Group) | Telangana drafts data centre policy with green power mandate, faster clearances | — |
-| Hindustan Times | HT Media (Birla family) | How Salman Khan's body doubles fill in for him when he is not on set, Maatrubhumi director Apoorva Lakhia explains the process \| HT Exclusive | — |
-| Hindustan Times | HT Media (Birla family) | Odisha hooch tragedy: CM Majhi orders bulldozer action against liquor mafia | — |
-| LiveMint | HT Media (Birla family) | Maatrubhumi row: Why Supreme Court refused to interfere in HC order banning screening of Salman Khan's 'Madirapan' song | — |
-| LiveMint | HT Media (Birla family) | Mint Explainer \| What India and Canada stand to gain from a trade deal | — |
-| News18 | Network18 / Reliance Industries | Telangana's Big Investment Push: 51 Industrial Parks & New Policies Unveiled At Global Summit 2026 | — |
-| News18 | Network18 / Reliance Industries | Congress Questions Z+ Security Cover of Lalu-Rabri Amid RJD-Congress Rift Over Delimitation Bill | — |
-| News18 | Network18 / Reliance Industries | 'Big Things Might Happen': US Envoy Fuels Trade Deal Buzz Ahead Of PM Modi's G20 Visit | — |
-| News18 | Network18 / Reliance Industries | Lalu Yadav, Rabri Devi Get Z+ Security Days After RJD MPs' Cross-Voting On Delimitation | — |
-| News18 | Network18 / Reliance Industries | Rahul Gandhi, Priyanka Stop At Srinagar Restaurant To Relish Traditional Kashmiri Cuisine \| Video | — |
-| News18 | Network18 / Reliance Industries | Andhra Pradesh Assembly Ratifies Delimitation-Women's Quota Bills | — |
-| News18 | Network18 / Reliance Industries | PM Modi's DMK Praise: Signs Of A Political Understanding? \| Delimitation, Deepam Row & Women's Quota | — |
-| News18 | Network18 / Reliance Industries | ‘You Defied Threats, Rejected Crores’: Rahul Gandhi's Letter To MPs Who Opposed Delimitation Bills | — |
-| News18 | Network18 / Reliance Industries | After Supporting Delimitation, Stalin Questions PM Modi Over Deepam Row: 'Not Proper To Speak' | — |
-| News18 | Network18 / Reliance Industries | Cabinet Reshuffle Unlikely Before 2027: PM Modi's Packed Calendar, Parliament Session Leaves Little Room | — |
-| News18 | Network18 / Reliance Industries | 'How Long Will You Deceive People?': Stalin Accuses Vijay Of Double Standards After PM Modi's Remarks On Deepam Row | — |
-| News18 | Network18 / Reliance Industries | Ambedkar's Name Muted In Tamil Film? Makkal Kaavalan Sparks Debate On Censorship & Creative Freedom | — |
-| Scroll.in | Scroll Media (independent) | Delimitation: BJP-ruled Assam, Bihar, Madhya Pradesh ratify bill | — |
-| Scroll.in | Scroll Media (independent) | ‘Why show Army in bad shape?’ SC refuses to stay HC order barring ‘Maatrubhumi’ film song | — |
-| Scroll.in | Scroll Media (independent) | ‘Maatrubhumi’ film producers move SC against HC order barring song | — |
-| Telangana Today | Telangana Publications | Warangal Congress leader performs fake currency-note abhishekam to Revanth Reddy portrait | — |
-| Telangana Today | Telangana Publications | Nearly half of 108 Telangana investment agreements enter implementation stage: Sridhar Babu | — |
-| BBC (India desk) | BBC (UK public corporation) | India could get a bigger parliament - but will that make democracy stronger? | — |
-| BBC (India desk) | BBC (UK public corporation) | Catherine visits Mumbai maternity hospital on the last day of royal trip | — |
-| The Hindu | Kasturi & Sons (The Hindu Group) | Bihar Assembly ratifies 132nd Constitution Amendment Bill on delimitation and women’s quota | — |
-| The Hindu | Kasturi & Sons (The Hindu Group) | Telangana Logistics Policy 2026-31 launched | — |
-| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | SC declines to interfere with HC order directing removal of song from Salman Khan-starrer ‘Maatrubhumi’ | — |
-| Times of India | Bennett, Coleman & Co. (Times Group) | After women’s quota, Naidu pitches for ‘One Nation-One Election’ | — |
-| Hindustan Times | HT Media (Birla family) | Bihar upgrades Lalu Prasad and Rabri Devi's security cover to Z-plus category | — |
-| Hindustan Times | HT Media (Birla family) | Delimitation bill ratified by 5 states; more to follow | — |
-| NDTV | Adani Group (AMG Media Networks) | Stock Market Today: All You Need To Know Going Into Trade On Dec 8 | — |
-| News18 | Network18 / Reliance Industries | PM Modi's Deepam Guarantee \| Ripples in Political Circles: Is 'Free Temple' Law Loading? \| News18 | — |
-| News18 | Network18 / Reliance Industries | Maharashtra Tables ₹91,118-Crore Supplementary Demands; ₹15,000 Crore Earmarked For Drought Relief | — |
-| Telangana Today | Telangana Publications | Venkaiah Naidu unveils retired IPS officer’s autobiography in Hyderabad | — |
-| BBC (India desk) | BBC (UK public corporation) | Modi's bills to dramatically expand parliament cleared by lawmakers | — |
-| BBC (India desk) | BBC (UK public corporation) | India wants a bigger parliament – but who wins, who loses? | — |
-| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | Today’s Stock Recommendation: December 08, 2026 | — |
-| Hindustan Times | HT Media (Birla family) | Numerology Horoscope Today for December 8, 2026: Your sharp mind can catch a mistake others missed today | — |
-| Hindustan Times | HT Media (Birla family) | Horoscope for December 8, 2026: Leo folks may face disappointment or delayed outcome at work, an unexpected change for Sagittarius | — |
-| Hindustan Times | HT Media (Birla family) | Panchang Today, December 8, 2026: Krishna Amavasya under Anuradha Nakshatra | — |
-| Hindustan Times | HT Media (Birla family) | Pisces horoscope for December 8, 2026: Your restless mind might make it harder to settle comfortably into a shared moment | — |
-| Hindustan Times | HT Media (Birla family) | Aquarius horoscope for December 8, 2026: A possible property matter in your spouse's name may bring the partnership into practical focus | — |
-| Hindustan Times | HT Media (Birla family) | Capricorn horoscope for December 8, 2026: A short work-related trip is favored even though the longer journey is cancelled | — |
-| Hindustan Times | HT Media (Birla family) | Sagittarius horoscope for December 8, 2026: This might be a difficult day for your budget, and you may also find it harder to get emotional comfort | — |
-| Hindustan Times | HT Media (Birla family) | Scorpio horoscope for December 8, 2026: This is a day for gaining recognition and pursuing business; be careful while making important decisions | — |
-| Hindustan Times | HT Media (Birla family) | Libra horoscope for December 8, 2026: The day favors taking on an unfamiliar assignment, especially the one that asks you to move beyond a routine | — |
-| Hindustan Times | HT Media (Birla family) | Virgo horoscope for December 8, 2026: Be careful what you promise when another person asks for a definite answer | minimizing: only |
-| Hindustan Times | HT Media (Birla family) | Leo horoscope for December 8, 2026: A new vehicle purchase is possible, and receiving money from your parents is another possibility | — |
-| Hindustan Times | HT Media (Birla family) | Cancer horoscope for December 8, 2026: It is advised to give your strongest idea a clear place in today's work or study | — |
-| Hindustan Times | HT Media (Birla family) | Gemini horoscope for December 8, 2026: Jupiter in Leo, your third house, may support initiative, with results that match your efforts | — |
-| Hindustan Times | HT Media (Birla family) | Taurus horoscope for December 8, 2026: Saturn in Pisces, your eleventh house, might bring slow, steady gains, and movement towards a long-held goal | — |
-| Hindustan Times | HT Media (Birla family) | Aries horoscope for December 8, 2026: This might be an unfavorable day for investments; it is advisable to leave this decision for another day | — |
-| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | Sensex today \| Stock Market Live Updates: Stock to buy today: Star Health and Allied Insurance Company (₹604.25) – BUY | — |
-| Times of India | Bennett, Coleman & Co. (Times Group) | Volatility up as revamped CAS takes effect | — |
-| Times of India | Bennett, Coleman & Co. (Times Group) | Numerology Predictions Today, December 8, 2026: Read your personalised forecast for numbers 1 to 9 | — |
-| Times of India | Bennett, Coleman & Co. (Times Group) | Pisces Shani Horoscope Today, 8 December 2026: Moon Moves Into Jyeshtha This Evening, and Shani Rewards Steady Care of a Family Money Talk | minimizing: only |
-| Moneycontrol | Network18 / Reliance Industries | Buy HDFC Life Insurance Company; target of Rs 739: ICICI Securities | — |
-| Moneycontrol | Network18 / Reliance Industries | Buy Patel Engineering; target of Rs 80: ICICI Direct | — |
-| Moneycontrol | Network18 / Reliance Industries | Accumulate Infosys; target of Rs 1531: KR Choksey | — |
-| Moneycontrol | Network18 / Reliance Industries | Buy Jindal Drilling and Industries; target of Rs 960: Anand Rathi | — |
-| Moneycontrol | Network18 / Reliance Industries | Buy Navneet Education; target of Rs 182: Prabhudas Lilladher | — |
-| Moneycontrol | Network18 / Reliance Industries | Sell Indus Tower; target of Rs 260: ICICI Securities | — |
-| Moneycontrol | Network18 / Reliance Industries | Buy City Union Bank; target of Rs 170: ICICI Securities | — |
-| Moneycontrol | Network18 / Reliance Industries | Buy Hatsun Agro Products; target of Rs 1190: ICICI Securities | — |
-| Moneycontrol | Network18 / Reliance Industries | Buy HDFC Bank; target of Rs 1,850: ICICI Securities | — |
-| Moneycontrol | Network18 / Reliance Industries | Buy Tejas Networks; target of Rs 1100: Emkay Global Financial | — |
-| Moneycontrol | Network18 / Reliance Industries | Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial | — |
-| Moneycontrol | Network18 / Reliance Industries | Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial | — |
-| Moneycontrol | Network18 / Reliance Industries | Reduce Persistent Systems; target of Rs 3700: Emkay Global Financial | — |
-| Moneycontrol | Network18 / Reliance Industries | Reduce Aditya Birla Fashion and Retail; target of Rs 230: Emkay Global Financial | — |
-| Moneycontrol | Network18 / Reliance Industries | Reduce Wipro; target of Rs 410: ICICI Securities | — |
+| India Today | Living Media (India Today Group) | Amit Shah on Padole row: Why stop an MP when BJP had numbers for Delimitation Bill? | — |
+| India Today | Living Media (India Today Group) | Sindarov demolishes Gukesh in Game 12, closes in on World Chess Championship title | — |
+| India Today | Living Media (India Today Group) | Kerala HC bars Sabarimala cultural events without prior nod to prevent overcrowding | — |
+| India Today | Living Media (India Today Group) | Frank Miller, legendary comic book writer behind Batman and Sin City, dies at 69 | — |
+| India Today | Living Media (India Today Group) | Congress doors always open for those wanting to return, but conditions apply: Kharge | — |
+| India Today | Living Media (India Today Group) | 26/11 mastermind Hafiz Saeed, Zaki-ur-Rehman Lakhvi, 5 others declared absconders | — |
+| India Today | Living Media (India Today Group) | 40 lakh voters face exclusion from Delhi's final roll as verification drive ends | — |
+| India Today | Living Media (India Today Group) | Child born out of rape is also a victim, entitled to separate compensation: SC | — |
+| India Today | Living Media (India Today Group) | Why should we take Razia's responsibility? Amit Shah turns Owaisi's jibe around | — |
+| Onmanorama (Kerala) | Malayala Manorama Group (Kandathil family) | Kerala HC denies permission for Nandagovindam Bhajans programme at Pamba; cites heavy pilgrim rush | alarmist: surge |
+| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | Bangladesh summons India diplomat over alleged drone incursion | minimizing: alleged |
+| The Hindu | Kasturi & Sons (The Hindu Group) | World Chess Championship HIGHLIGHTS: Sindarov beats Gukesh in Game 12, moves within reach of World Championship title | minimizing: only |
+| Times of India | Bennett, Coleman & Co. (Times Group) | World Chess Championship: D Gukesh on brink of losing world title after crushing defeat to Javokhir Sindarov | minimizing: just |
+| Hindustan Times | HT Media (Birla family) | Frank Miller, creator of Batman: The Dark Knight Returns and Sin City, dies at 69 | — |
+| Hindustan Times | HT Media (Birla family) | D Gukesh stuns Javokhir Sindarov in Game11 of the World Chess Championship\| HT India | — |
+| Hindustan Times | HT Media (Birla family) | NIA court declares 26/11 accused Hafiz Saeed an absconder, directs proclamation in Pak newspapers | — |
+| LiveMint | HT Media (Birla family) | Priyanka Gandhi's son Raihan Vadra likely to marry fiancée Aviva Baig on February 15: What we know | — |
+| NDTV | Adani Group (AMG Media Networks) | "Disgusting": Internet Slams Spanish Commentators Over Gukesh Racism Row | alarmist: slams |
+| News18 | Network18 / Reliance Industries | 26/11 Mumbai Attacks: NIA Court Declares Hafiz Saeed, Zaki Lakhvi & 5 Others Proclaimed Offenders | minimizing: alleged |
+| News18 | Network18 / Reliance Industries | My Gulmarg Gondola Experience: When Tourist FOMO And Poor Crowd Control Took Over | — |
+| News18 | Network18 / Reliance Industries | 26/11 Mastermind Hafiz Saeed Declared Fugitive By NIA Court: 'Pakistani Authorities Failed To Respond' | — |
+| News18 | Network18 / Reliance Industries | Curry Masala: Spanish Commentators Trigger Outrage With Alleged Racist Remarks During D Gukesh's Win | minimizing: alleged |
+| India Today | Living Media (India Today Group) | I'm not Rahul Gandhi, know how to keep secrets: Shah refers to Supriya Sule row | — |
+| India Today | Living Media (India Today Group) | Didn't even say 'Ta-ta, bye-bye': Amit Shah taunts Rahul Gandhi for ditching DMK | — |
+| India Today | Living Media (India Today Group) | Sindarov demolishes Gukesh in Game 12, closes in on World Chess Championship title | — |
+| India Today | Living Media (India Today Group) | Nehru used kathmulla in Parliament, not an abusive word: Amit Shah defends its use | — |
+| India Today | Living Media (India Today Group) | Next Punjab CM from Akali: Amit Shah reiterates big brother tag for ally ahead of polls | — |
+| India Today | Living Media (India Today Group) | Vijay's delimitation silence: In TN, one tiger goes missing, another loses its voice | — |
+| India Today | Living Media (India Today Group) | Amit Shah on Padole row: Why stop an MP when BJP had numbers for Delimitation Bill? | — |
+| India Today | Living Media (India Today Group) | Next Punjab CM from Akali: Amit Shah reiterates big brother tag for ally ahead of polls | — |
+| India Today | Living Media (India Today Group) | Run banana, not brown banana: Commentator denies racist remarks during Gukesh's match | — |
+| India Today | Living Media (India Today Group) | Why Z+ security for Lalu, Rabri Devi acquired political undertones | — |
+| India Today | Living Media (India Today Group) | How Darjeeling police made a major anti-narcotics breakthrough | — |
+| India Today | Living Media (India Today Group) | Why NGT cracked the whip over drinking water on Madhya Pradesh | — |
+| India Today | Living Media (India Today Group) | Goa polls: How tribal political quota demand could muddy the waters for BJP | — |
+| India Today | Living Media (India Today Group) | How delimitation shortchanges Gujarat in seats, widens its urban-rural gap | — |
+| India Today | Living Media (India Today Group) | Never called anyone traitor, says Kharge amid Youth Congress vandalism | — |
+| India Today | Living Media (India Today Group) | 26/11 mastermind Hafiz Saeed, Zaki-ur-Rehman Lakhvi, 5 others declared absconders | — |
+| India Today | Living Media (India Today Group) | Chitrangda Singh dialled Salman Khan at Agenda AajTak. Here's what went down | — |
+| India Today | Living Media (India Today Group) | Why should we take Razia's responsibility? Amit Shah turns Owaisi's jibe around | — |
+| India Today | Living Media (India Today Group) | Next Punjab CM from Akali: Amit Shah reiterates big brother tag for ally ahead of polls | — |
+| India Today | Living Media (India Today Group) | Microsoft employee accepts voluntary exit offer, says manager urged him to quit | — |
+| India Today | Living Media (India Today Group) | Aaryavir Sehwag earns maiden senior team call-up, named in Delhi's Vijay Hazare squad | — |
+| India Today | Living Media (India Today Group) | Neymar chants Har Har Mahadev at Anant Ambani's Vantara, performs pooja | — |
+| Telangana Today | Telangana Publications | Tilak Varma to lead Hyderabad in first three Vijay Hazare Trophy matches | — |
+| BBC (India desk) | BBC (UK public corporation) | The Pakistani dramas winning fans in India – despite the divide | — |
+| BBC (India desk) | BBC (UK public corporation) | Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind | — |
+| BBC (India desk) | BBC (UK public corporation) | Why a bottled water scare has exposed India's struggle for safe drinking water | — |
+| LiveMint | HT Media (Birla family) | Microsoft employee, 56, leaves job he loved after 15 years: Why he chose early retirement? What's next for him? | — |
+| News18 | Network18 / Reliance Industries | India-Bangladesh Ganga Water Sharing Treaty Expires On Dec 12: What Will Happen If It Is Not Renewed? | — |
+| News18 | Network18 / Reliance Industries | Rahul's Message To Youth Congress: Keep Fighting Peacefully \| INDIA Bloc Rift Deepens \| BREAKING | — |
+| Scroll.in | Scroll Media (independent) | NCP(SP) spokesperson Anish Gawande resigns over party’s support for delimitation bill | — |
+| Scroll.in | Scroll Media (independent) | NCP(SP), RJD not to be part of INDIA bloc strategy for Parliament’s Winter Session, says TMC leader | — |
+| BBC (India desk) | BBC (UK public corporation) | Foreign investors return to India but its economy faces fresh challenges | — |
+| The Hindu | Kasturi & Sons (The Hindu Group) | India signals Ganga Water Treaty will have to be renegotiated | — |
+| The Hindu | Kasturi & Sons (The Hindu Group) | ‘Defending the Constitution comes first’: Saurav Das on Anish Gawande joining CJP | — |
+| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | Examining India’s Q2 GDP growth | — |
+| News18 | Network18 / Reliance Industries | INDIA Bloc In Trouble? RJD, Sharad Pawar's NCP Faction Eye NDA Merger? \| Plain Speak \| News18 | — |
+| News18 | Network18 / Reliance Industries | 'Lost Hope In Parliament': Anish Gawande Joins Cockroach Janata Party After Quitting NCP (SP) | — |
+| Scroll.in | Scroll Media (independent) | Rush Hour: Anish Gawande quits NCP(SP), filmmaker booked under UAPA dies in custody & more | — |
 
-## Is Pakistan able to stem rising security threats in Balochistan?
-Covered by 5 outlets · framing divergence 0.77
-- Same actors, different labels: attack, operation
-- Same actors, different labels: militants, terrorists
+## 37-year-old man dies after stabbing on Bronx subway
+Covered by 5 outlets · framing divergence 0.05
 
 **Factual record** (corroboration-tiered — agreement is a weight, not verified truth):
-- `corroborated` 2026-12-06T05:53 — armed group members _(Dawn (Pakistan), Scroll.in)_
-- `corroborated` 2026-12-07T11:14 — reko diq military action _(Dawn (Pakistan), LiveMint)_
-
-**Consequences (as reported — what started, not who arranged it):**
-- strike — first seen 2026-09-05T09:56, reported by The Hindu, NDTV, Dawn (Pakistan), Hindustan Times
-- campaign — first seen 2026-09-20T10:15, reported by Times of India, Telangana Today
-- protest — first seen 2026-10-03T17:25, reported by The Hindu, Dawn (Pakistan), LiveMint, Times of India
-- march — first seen 2026-10-28T18:00, reported by LiveMint
-- rally — first seen 2026-11-04T14:56, reported by News18, Scroll.in
+- `corroborated` 2026-12-08T12:39 — capture military action _(News18, The Hindu)_
 
 | Outlet | Owner | Headline | Loaded terms |
 |---|---|---|---|
-| LiveMint | HT Media (Birla family) | Balochistan’s copper and gold reserves: How the Reko Diq attack threatens Pakistan’s mining ambitions | — |
-| Scroll.in | Scroll Media (independent) | Pakistan: Eight hostages, including foreign citizens, killed in militant attack on mine | — |
-| BBC (India desk) | BBC (UK public corporation) | Pakistan accuses India's spy agency of masterminding copper mine attack | minimizing: claims |
-| Al Jazeera (South Asia) | Al Jazeera Media Network (Qatar state-funded) | Is Pakistan able to stem rising security threats in Balochistan? | — |
-| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | Naqvi reiterates India's 'clear' involvement in Reko Diq attack, says world will have to join Pakistan in fight against terrorism | — |
-| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | Govt says Reko Diq attack planned in Afghanistan as Senate adopts resolution condemning incident | militarized: assault |
-| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | PM Shehbaz vows to bring Reko Diq attackers to justice, condoles deaths in phone call with South African president | — |
+| The Hindu | Kasturi & Sons (The Hindu Group) | Watch: Vandalur Tiger Escape: What happened and what comes next? | — |
+| The Hindu | Kasturi & Sons (The Hindu Group) | Watch: Kumki elephant Bomman heads to Chennai for tiger capture operation from Mudumalai | — |
+| News18 | Network18 / Reliance Industries | Dodging Traps, Roaming Around: Chennai's Man-Eating Tiger Continues To Evade Capture For 4th Day | — |
+| News18 | Network18 / Reliance Industries | Man-Eating Tiger T-37 Spotted On Chennai Highway, NSG Commandos Join Hunt \| Tamil Nadu \| News18 | — |
+| News18 | Network18 / Reliance Industries | Madras High Court Orders T-37 Tiger To Be Captured Alive, Warns Tamil Nadu Officials \| News18 | — |
+| Scroll.in | Scroll Media (independent) | Chennai: Tiger that escaped from zoo spotted on road, returns to forest | — |
+| Scroll.in | Scroll Media (independent) | Chennai’s escaped tiger haggles with auto drivers, complains about potholes as memes flood internet | alarmist: flood |
+| Scroll.in | Scroll Media (independent) | Chennai: Escaped conflict tiger spotted within Vandalur zoo care centre premises | — |
+| BBC (India desk) | BBC (UK public corporation) | Drones, commandos and goats: The hunt for a tiger on the loose in India | — |
+| Al Jazeera (South Asia) | Al Jazeera Media Network (Qatar state-funded) | 37-year-old man dies after stabbing on Bronx subway | — |
+| News18 | Network18 / Reliance Industries | Man Buys House In Wife's Name, Stabs Her 24 Times After She Refuses To Hand It Over; Dies By Suicide Later | — |
 
-## Andhra Pradesh penalises registrars for delays in birth, death Registration
-Covered by 3 outlets · framing divergence 0.0
+## Delhi’s winter peak power demand set to touch record 6,300 MW
+Covered by 5 outlets · framing divergence 0.05
+- Reaction vocabulary present: demands
 
 **Consequences (as reported — what started, not who arranged it):**
 - protest — first seen 2026-08-25T13:56, reported by The Hindu, Times of India, Telangana Today
@@ -269,86 +157,225 @@ Covered by 3 outlets · framing divergence 0.0
 
 | Outlet | Owner | Headline | Loaded terms |
 |---|---|---|---|
-| Times of India | Bennett, Coleman & Co. (Times Group) | Andhra Pradesh penalises registrars for delays in birth, death Registration | — |
-| Telangana Today | Telangana Publications | KRMB allocates 4.4 TMCft of Nagarjuna Sagar water each to Telangana, Andhra Pradesh | — |
-| BBC (India desk) | BBC (UK public corporation) | Why a bottled water scare has exposed India's struggle for safe drinking water | — |
+| The Hindu | Kasturi & Sons (The Hindu Group) | Sridhar Babu accuses opposition of political jealousy over Global Summit | — |
+| Telangana Today | Telangana Publications | Telangana bags 2.56 lakh crore investment pledges: Sridhar Babu | — |
+| Telangana Today | Telangana Publications | Telangana needs 20,000 MW additional power for new industries: Bhatti | — |
+| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | ITGS2026: Telangana secures ₹3 lakh cr investment deals, more to follow | — |
+| Times of India | Bennett, Coleman & Co. (Times Group) | Delhi’s winter peak power demand set to touch record 6,300 MW | — |
+| Telangana Today | Telangana Publications | Telangana attracts Rs 5.75 lakh crore investment proposals at Global Summit | — |
+| Telangana Today | Telangana Publications | Hemant Soren, Bhatti Vikramarka allegedly stopped from receiving Rajnath Singh | — |
+| Telangana Today | Telangana Publications | Army, Air Force chiefs meet Revanth Reddy at Telangana Global Summit | — |
+| Telangana Today | Telangana Publications | Telangana’s data centre push faces criticism over water and power demands | — |
+| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | Telangana unveils SpaceTech policy targeting ₹25,000 cr investment | alarmist: surge |
+| News18 | Network18 / Reliance Industries | Telangana CM Revanth Reddy Unveils Education Reforms, Vows To Bring Oxford, Harvard, MIT To State | — |
 
-## Iran says four tankers on fire after hitting mines in Hormuz
-Covered by 2 outlets · framing divergence 0.0
+## Reduce Wipro; target of Rs 410: ICICI Securities
+Covered by 5 outlets · framing divergence 0.0
 
 **Consequences (as reported — what started, not who arranged it):**
-- strike — first seen 2026-08-22T14:03, reported by Hindustan Times, Al Jazeera (South Asia), Dawn (Pakistan), LiveMint, News18, Business Line (The Hindu), Telangana Today, NDTV, The Hindu, Times of India, Deccan Chronicle
-- demand — first seen 2026-08-25T05:28, reported by Telangana Today, LiveMint, Al Jazeera (South Asia), Dawn (Pakistan), The Hindu
-- campaign — first seen 2026-08-26T21:22, reported by LiveMint, Dawn (Pakistan), Al Jazeera (South Asia), The Hindu, Times of India, NDTV, Hindustan Times
-- march — first seen 2026-09-06T02:56, reported by Al Jazeera (South Asia), Dawn (Pakistan), The Hindu, LiveMint
-- rally — first seen 2026-09-08T14:42, reported by NDTV, LiveMint, Business Line (The Hindu), Hindustan Times, Al Jazeera (South Asia)
-- petition — first seen 2026-09-11T16:43, reported by LiveMint
-- protest — first seen 2026-09-17T17:02, reported by Al Jazeera (South Asia), Dawn (Pakistan), Times of India, News18, LiveMint
-- marched — first seen 2026-09-19T10:56, reported by Al Jazeera (South Asia)
-- backlash — first seen 2026-09-19T20:13, reported by Al Jazeera (South Asia), Dawn (Pakistan), Hindustan Times, NDTV
-- campaigning — first seen 2026-10-25T01:56, reported by LiveMint
-- campaigned — first seen 2026-10-25T09:14, reported by Dawn (Pakistan)
+- protest — first seen 2026-07-21T08:59, reported by The Hindu, Scroll.in, Telangana Today, Times of India, BBC (India desk), LiveMint, India Today, Hindustan Times, NDTV, News18, Dawn (Pakistan), Al Jazeera (South Asia), Business Line (The Hindu), The News Minute, Onmanorama (Kerala), ABP News, Deccan Chronicle
+- protesting — first seen 2026-07-21T08:59, reported by News18, BBC (India desk), The Hindu, Scroll.in, Hindustan Times, Telangana Today, India Today, Al Jazeera (South Asia), Onmanorama (Kerala), NDTV, Times of India, LiveMint, Dawn (Pakistan)
+- demand — first seen 2026-08-23T14:19, reported by Dawn (Pakistan), NDTV, India Today, LiveMint, Times of India, Hindustan Times, News18, Telangana Today, The Hindu, Al Jazeera (South Asia), Scroll.in, The News Minute, Business Line (The Hindu), Onmanorama (Kerala)
+- petition — first seen 2026-08-22T16:00, reported by Dawn (Pakistan), Telangana Today, News18, India Today, Scroll.in, LiveMint, Hindustan Times, The Hindu, Times of India, NDTV, Business Line (The Hindu), The News Minute, Al Jazeera (South Asia)
+- protested — first seen 2026-08-23T13:36, reported by Times of India, News18, Telangana Today, Al Jazeera (South Asia), LiveMint, Scroll.in, India Today, NDTV, The Hindu, Onmanorama (Kerala), Dawn (Pakistan)
+- march — first seen 2026-03-16T05:04, reported by Times of India, The Daily Star (Bangladesh), India Today, Telangana Today, LiveMint, Scroll.in, News18, Hindustan Times, The Hindu, NDTV, Dawn (Pakistan), Al Jazeera (South Asia), Business Line (The Hindu), The News Minute, BBC (India desk), Deccan Chronicle
+- campaign — first seen 2026-08-21T00:04, reported by BBC (India desk), Al Jazeera (South Asia), Telangana Today, Business Line (The Hindu), Hindustan Times, Scroll.in, NDTV, The Hindu, News18, LiveMint, Times of India, India Today, Dawn (Pakistan), Onmanorama (Kerala), Deccan Chronicle, Indian Express
+- rally — first seen 2026-08-23T14:48, reported by Telangana Today, India Today, Hindustan Times, LiveMint, News18, Scroll.in, Times of India, Business Line (The Hindu), The Hindu, Dawn (Pakistan), Al Jazeera (South Asia), NDTV, The News Minute, BBC (India desk), Indian Express
+- backlash — first seen 2026-08-23T10:00, reported by News18, India Today, Hindustan Times, BBC (India desk), Al Jazeera (South Asia), LiveMint, Times of India, Business Line (The Hindu), Dawn (Pakistan), NDTV, The Hindu
+- strike — first seen 2026-08-24T08:15, reported by LiveMint, Times of India, India Today, Telangana Today, News18, Al Jazeera (South Asia), NDTV, The News Minute, Dawn (Pakistan), Hindustan Times, The Hindu, Business Line (The Hindu), Scroll.in, Deccan Chronicle
+- boycott — first seen 2026-08-27T21:32, reported by India Today, Times of India, Al Jazeera (South Asia), Telangana Today, Dawn (Pakistan), NDTV, Hindustan Times, News18, Scroll.in, Onmanorama (Kerala), The Hindu
+- marche — first seen 2026-08-27T16:21, reported by India Today, Telangana Today, Dawn (Pakistan), The Hindu, Al Jazeera (South Asia), News18, Scroll.in, Hindustan Times
+- dharna — first seen 2026-08-29T06:12, reported by Hindustan Times, Telangana Today, News18, The Hindu, India Today, Times of India
+- walkout — first seen 2026-09-03T11:43, reported by India Today, The Hindu, Hindustan Times, Dawn (Pakistan), LiveMint, Al Jazeera (South Asia), Scroll.in, News18
+- marched — first seen 2026-09-03T18:35, reported by NDTV, Al Jazeera (South Asia), Scroll.in, News18, Hindustan Times, Dawn (Pakistan)
+- campaigning — first seen 2026-09-09T09:21, reported by Scroll.in, India Today, The Hindu, Times of India, News18, LiveMint
+- rasta roko — first seen 2026-09-12T14:43, reported by Telangana Today
+- marching — first seen 2026-09-25T13:26, reported by Dawn (Pakistan), The Hindu, LiveMint
+- petitioning — first seen 2026-10-01T03:30, reported by Scroll.in, Al Jazeera (South Asia)
+- bandh — first seen 2026-10-06T17:23, reported by Hindustan Times
+- petitioned — first seen 2026-10-12T08:55, reported by Al Jazeera (South Asia), Onmanorama (Kerala)
+- campaigned — first seen 2026-10-13T12:06, reported by News18, The Hindu, Telangana Today, Dawn (Pakistan), LiveMint, Hindustan Times, Times of India
+- boycotted — first seen 2026-10-15T03:50, reported by Dawn (Pakistan), India Today
+- rallying — first seen 2026-11-02T04:14, reported by India Today, NDTV
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| The Hindu | Kasturi & Sons (The Hindu Group) | HDFC’s private banking head Rakesh Singh quits in first major exit after Anup Bagchi's joining | — |
+| Moneycontrol | Network18 / Reliance Industries | Buy HDFC Bank; target of Rs 1,850: ICICI Securities | — |
+| Moneycontrol | Network18 / Reliance Industries | Buy Tejas Networks; target of Rs 1100: Emkay Global Financial | — |
+| Moneycontrol | Network18 / Reliance Industries | Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial | — |
+| Moneycontrol | Network18 / Reliance Industries | Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial | — |
+| Moneycontrol | Network18 / Reliance Industries | Reduce Persistent Systems; target of Rs 3700: Emkay Global Financial | — |
+| Moneycontrol | Network18 / Reliance Industries | Reduce Aditya Birla Fashion and Retail; target of Rs 230: Emkay Global Financial | — |
+| Moneycontrol | Network18 / Reliance Industries | Reduce Wipro; target of Rs 410: ICICI Securities | — |
+| Moneycontrol | Network18 / Reliance Industries | Buy HDFC Life Insurance Company; target of Rs 739: ICICI Securities | — |
+| Moneycontrol | Network18 / Reliance Industries | Buy Patel Engineering; target of Rs 80: ICICI Direct | — |
+| Moneycontrol | Network18 / Reliance Industries | Accumulate Infosys; target of Rs 1531: KR Choksey | — |
+| Moneycontrol | Network18 / Reliance Industries | Buy Jindal Drilling and Industries; target of Rs 960: Anand Rathi | — |
+| Moneycontrol | Network18 / Reliance Industries | Buy Navneet Education; target of Rs 182: Prabhudas Lilladher | — |
+| Moneycontrol | Network18 / Reliance Industries | Sell Indus Tower; target of Rs 260: ICICI Securities | — |
+| Moneycontrol | Network18 / Reliance Industries | Buy City Union Bank; target of Rs 170: ICICI Securities | — |
+| Moneycontrol | Network18 / Reliance Industries | Buy Hatsun Agro Products; target of Rs 1190: ICICI Securities | — |
+| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | South Indian Bank and Federal Bank raise deposit rates as RBI hikes repo | — |
+| NDTV | Adani Group (AMG Media Networks) | Why Gold Could Rise Even If Fed Hikes Rates On Wednesday: Analysts Map Out 3 Scenarios | — |
+| LiveMint | HT Media (Birla family) | US Fed meeting date and time in India (IST); FOMC rate hike decision, outcome announcement schedule of Chair Kevin Warsh | — |
+
+## Telangana sets up Nipah virus control room
+Covered by 4 outlets · framing divergence 0.0
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| The Hindu | Kasturi & Sons (The Hindu Group) | Bandi Sanjay Kumar orders enhanced Nipah surveillance, strict monitoring of private hospitals in Karimnagar | — |
+| Scroll.in | Scroll Media (independent) | Telangana: 350 under surveillance after two suspected Nipah deaths in Jagtial | — |
+| Scroll.in | Scroll Media (independent) | Nipah virus: Telangana issues advisory after reports of illness in Jagtial district | — |
+| Telangana Today | Telangana Publications | Telangana: Karimnagar toddy outlets shut amid Nipah scare | — |
+| Telangana Today | Telangana Publications | No confirmed Nipah deaths in Karimnagar, 32 suspected contacts isolated | — |
+| Telangana Today | Telangana Publications | Nipah virus scare hits toddy sales across north Telangana | — |
+| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | Telangana sets up Nipah virus control room | — |
+
+## Pakistan accuses India's spy agency of masterminding copper mine attack
+Covered by 4 outlets · framing divergence 0.3
+
+**Consequences (as reported — what started, not who arranged it):**
+- backlash — first seen 2026-10-28T11:15, reported by LiveMint
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| Times of India | Bennett, Coleman & Co. (Times Group) | US charges Chinese executive in alleged Nvidia AI chip smuggling to China | minimizing: alleged |
+| Hindustan Times | HT Media (Birla family) | More Megaspeed executives linked to China's spy agency, US intelligence finds | — |
+| BBC (India desk) | BBC (UK public corporation) | Pakistan accuses India's spy agency of masterminding copper mine attack | minimizing: claims |
+| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | US charges person working on behalf of Megaspeed with diverting Nvidia technology to China | — |
+
+## Liquor To Get Costlier From April 1 As Delhi Approves New Excise Policy
+Covered by 4 outlets · framing divergence 0.0
+
+**Consequences (as reported — what started, not who arranged it):**
+- demand — first seen 2026-12-06T02:17, reported by News18
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| Hindustan Times | HT Media (Birla family) | Hotels, clubs, restaurants may stay open till 3 am on 12 days a year: Delhi excise policy | — |
+| LiveMint | HT Media (Birla family) | Delhi's new excise policy may make liquor costlier as license fees, excise duty set to rise | — |
+| NDTV | Adani Group (AMG Media Networks) | Liquor To Get Costlier From April 1 As Delhi Approves New Excise Policy | — |
+| News18 | Network18 / Reliance Industries | Delhi Cabinet Clears New Excise Policy: 100 Liquor Outlets To Shut, Prices May Rise | — |
+
+## Court issues injunction against protest at MIA
+Covered by 3 outlets · framing divergence 0.2
+- Reaction vocabulary present: protest
+
+**Consequences (as reported — what started, not who arranged it):**
+- campaign — first seen 2026-08-21T00:04, reported by The Hindu, Hindustan Times, Telangana Today, BBC (India desk), Scroll.in, NDTV, News18
+- protested — first seen 2026-09-02T15:02, reported by Hindustan Times
+- protest — first seen 2026-07-22T14:59, reported by BBC (India desk), Hindustan Times, News18, Scroll.in, Telangana Today, Times of India, Dawn (Pakistan), The Hindu, Al Jazeera (South Asia), Onmanorama (Kerala)
+- demand — first seen 2026-09-10T14:59, reported by Telangana Today
+- march — first seen 2026-09-12T22:37, reported by Al Jazeera (South Asia), News18, BBC (India desk)
+- rally — first seen 2026-09-20T20:08, reported by Dawn (Pakistan)
+- dharna — first seen 2026-10-14T07:29, reported by LiveMint
+- protesting — first seen 2026-10-13T12:00, reported by Scroll.in
+- marche — first seen 2026-11-14T18:45, reported by Hindustan Times
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| The Hindu | Kasturi & Sons (The Hindu Group) | Court issues injunction against protest at MIA | — |
+| Scroll.in | Scroll Media (independent) | Centre defends Imran Khan’s ‘Leave India’ notice, alleges actor concealed role in protest | minimizing: alleged |
+| Onmanorama (Kerala) | Malayala Manorama Group (Kandathil family) | DYFI dentist who lost job after protest against minister faces arrest over medical negligence protest | — |
+
+## At Moga rally, Modi guarantees ‘chitta-free’ Punjab
+Covered by 3 outlets · framing divergence 0.12
+- Reaction vocabulary present: campaign, rally
+
+**Factual record** (corroboration-tiered — agreement is a weight, not verified truth):
+- `corroborated` 2026-11-16T08:13 — prime minister narendra modi _(BBC (India desk), Hindustan Times)_
+
+**Consequences (as reported — what started, not who arranged it):**
+- protest — first seen 2026-07-22T14:59, reported by Al Jazeera (South Asia), The Hindu, Scroll.in, BBC (India desk), Telangana Today, Hindustan Times, News18, Dawn (Pakistan), Business Line (The Hindu), LiveMint
+- campaign — first seen 2026-09-07T19:01, reported by News18, NDTV, Telangana Today, The Hindu, LiveMint, Scroll.in, Dawn (Pakistan), Hindustan Times, Onmanorama (Kerala)
+- marched — first seen 2026-09-10T18:36, reported by NDTV
+- strike — first seen 2026-09-13T04:09, reported by Times of India, The Hindu, Business Line (The Hindu), LiveMint, News18, Telangana Today, Al Jazeera (South Asia), Hindustan Times, NDTV, Dawn (Pakistan)
+- march — first seen 2026-09-19T14:21, reported by Business Line (The Hindu), Scroll.in, Hindustan Times, News18, The Hindu, LiveMint, Telangana Today
+- protesting — first seen 2026-09-21T10:41, reported by Telangana Today, BBC (India desk)
+- gherao — first seen 2026-09-23T10:35, reported by Hindustan Times
+- backlash — first seen 2026-09-24T10:41, reported by LiveMint, News18, BBC (India desk)
+- demand — first seen 2026-09-24T15:05, reported by News18, Scroll.in, Business Line (The Hindu)
+- dharna — first seen 2026-09-24T16:56, reported by News18
+- petitioning — first seen 2026-10-01T03:30, reported by Scroll.in
+- rally — first seen 2026-10-17T13:11, reported by NDTV, Hindustan Times, News18, LiveMint, Times of India
+- petition — first seen 2026-10-30T09:21, reported by Scroll.in
 - boycott — first seen 2026-11-19T11:51, reported by Scroll.in
-- marching — first seen 2026-11-26T15:29, reported by Al Jazeera (South Asia)
+- protested — first seen 2026-11-21T10:40, reported by LiveMint
 
 | Outlet | Owner | Headline | Loaded terms |
 |---|---|---|---|
-| The Hindu | Kasturi & Sons (The Hindu Group) | Iran says four tankers on fire after hitting mines in Hormuz | — |
-| Hindustan Times | HT Media (Birla family) | Vance says US not in major combat operations with Iran despite F-16 jet loss near Strait of Hormuz | — |
+| Times of India | Bennett, Coleman & Co. (Times Group) | SAD-BJP alliance will revive Punjab’s development: Sukhbir | — |
+| Hindustan Times | HT Media (Birla family) | Prime Minister Narendra Modi challenges Congress and Kejriwal in Punjab election rally\| HT India | minimizing: alleged |
+| BBC (India desk) | BBC (UK public corporation) | Prince and Princess of Wales play street cricket in Mumbai | — |
+| Times of India | Bennett, Coleman & Co. (Times Group) | At Moga rally, Modi guarantees ‘chitta-free’ Punjab | — |
+| BBC (India desk) | BBC (UK public corporation) | Catherine visits Mumbai maternity hospital on the last day of royal trip | — |
 
-## Trump plans to use money from TikTok settlement to fund giant arch
-Covered by 2 outlets · framing divergence 0.0
+## Editorial: Modi’s Canada visit — optimism in the air
+Covered by 3 outlets · framing divergence 0.0
 
-| Outlet | Owner | Headline | Loaded terms |
-|---|---|---|---|
-| The Hindu | Kasturi & Sons (The Hindu Group) | Trump plans to use money from TikTok settlement to fund giant arch | — |
-| Al Jazeera (South Asia) | Al Jazeera Media Network (Qatar state-funded) | Trump administration diverts $300m TikTok settlement to DC projects | — |
-
-## Brazil proposes tax on big tech companies
-Covered by 2 outlets · framing divergence 0.0
+**Factual record** (corroboration-tiered — agreement is a weight, not verified truth):
+- `corroborated` 2026-12-08T11:34 — foreign secretary vikram misri _(Hindustan Times, News18)_
 
 **Consequences (as reported — what started, not who arranged it):**
-- protest — first seen 2026-10-09T07:19, reported by BBC (India desk), Onmanorama (Kerala)
-- march — first seen 2026-10-25T10:12, reported by Times of India
-- demand — first seen 2026-11-10T14:30, reported by The Hindu
-- protested — first seen 2026-11-10T13:34, reported by Onmanorama (Kerala)
+- boycotting — first seen 2026-08-25T06:39, reported by LiveMint
+- demand — first seen 2026-08-30T19:35, reported by LiveMint, Times of India, Hindustan Times, Scroll.in
+- rally — first seen 2026-09-09T01:07, reported by The Hindu, Al Jazeera (South Asia), Dawn (Pakistan), LiveMint, Hindustan Times
+- march — first seen 2026-09-15T14:15, reported by LiveMint
+- campaign — first seen 2026-09-17T06:12, reported by Telangana Today, LiveMint, Times of India, Dawn (Pakistan), NDTV, Hindustan Times, Al Jazeera (South Asia)
+- protest — first seen 2026-09-17T13:39, reported by Al Jazeera (South Asia), Scroll.in, LiveMint
+- boycott — first seen 2026-09-22T05:27, reported by Scroll.in
+- backlash — first seen 2026-10-12T17:16, reported by LiveMint, Al Jazeera (South Asia)
+- strike — first seen 2026-10-19T03:55, reported by LiveMint, Al Jazeera (South Asia), Telangana Today
 
 | Outlet | Owner | Headline | Loaded terms |
 |---|---|---|---|
-| The Hindu | Kasturi & Sons (The Hindu Group) | Brazil proposes tax on big tech companies | — |
-| Times of India | Bennett, Coleman & Co. (Times Group) | Gram Panchayats have no legal right to impose toll tax: MPHC | — |
+| Hindustan Times | HT Media (Birla family) | 'Khisiyani billi khamba noche': Foreign Secy Misri's sharp retort to ex-Pak envoy over G20 exclusion | — |
+| News18 | Network18 / Reliance Industries | 'Khisiyani Billi...': Foreign Secretary Misri's Dig At Ex-Pak Diplomat Over G20 'Talk Shop' Remark | — |
+| Hindustan Times | HT Media (Birla family) | India, US made 'further progress' in negotiations for bilateral trade agreement, says foreign secretary Vikram Misri | — |
+| News18 | Network18 / Reliance Industries | PM Modi’s Four-Nation Tour: Trade, Investment And India’s Global Partnerships In Focus \| News18 | — |
+| Telangana Today | Telangana Publications | Editorial: Modi’s Canada visit — optimism in the air | — |
 
-## Rangareddy farmers criticise Telangana government over Global Summit
-Covered by 2 outlets · framing divergence 0.0
-- Reaction vocabulary present: demands, rally
+## SP chief Akhilesh Yadav’s convoy vandalised during Ayodhya Ram temple visit
+Covered by 3 outlets · framing divergence 0.22
+- Reaction vocabulary present: campaign, demands, protest, protesting, protests
+
+**Factual record** (corroboration-tiered — agreement is a weight, not verified truth):
+- `corroborated` 2026-12-08T11:09 — akhilesh yadav s _(News18, Scroll.in)_
+- `corroborated` 2026-12-08T11:18 — samajwadi party chief akhilesh _(Hindustan Times, News18)_
+- `corroborated` 2026-12-08T11:18 — clashed with police personnel _(News18, Scroll.in)_
+- `corroborated` 2026-12-08T11:18 — chief akhilesh yadav _(News18, Scroll.in)_
+- `corroborated` 2026-12-08T12:14 — s ayodhya visit _(Hindustan Times, News18)_
+- `corroborated` 2026-12-08T13:04 — ayodhya ram temple _(News18, Scroll.in)_
+- `corroborated` 2026-12-08T17:08 — akhilesh yadav's visit to _(Hindustan Times, News18)_
 
 **Consequences (as reported — what started, not who arranged it):**
-- protest — first seen 2026-08-31T14:53, reported by Scroll.in
-- campaigning — first seen 2026-11-10T14:00, reported by Telangana Today
-- demand — first seen 2026-11-17T18:13, reported by Deccan Chronicle, The Hindu
-- rally — first seen 2026-12-07T21:37, reported by The Hindu · NEW this run
+- demand — first seen 2026-09-01T08:24, reported by Telangana Today, News18
+- strike — first seen 2026-09-27T09:39, reported by LiveMint
+- protest — first seen 2026-10-02T15:19, reported by Telangana Today, Dawn (Pakistan), Hindustan Times, News18
+- protesting — first seen 2026-12-08T17:41, reported by Hindustan Times · NEW this run
+- campaign — first seen 2026-12-08T12:14, reported by News18 · NEW this run
 
 | Outlet | Owner | Headline | Loaded terms |
 |---|---|---|---|
-| The Hindu | Kasturi & Sons (The Hindu Group) | Rohit Pawar launches tractor rally demanding drought relief for farmers | — |
-| Telangana Today | Telangana Publications | Rangareddy farmers criticise Telangana government over Global Summit | — |
+| Hindustan Times | HT Media (Birla family) | Saints, Seers Clash With Police During Protest Against Akhilesh Yadav's Ayodhya Visit | militarized: clash |
+| Hindustan Times | HT Media (Birla family) | Just like Dec 6, 1992, Dec 8, 2026 will also be remembered: Owaisi on Akhilesh’s Ayodhya visit | minimizing: just |
+| News18 | Network18 / Reliance Industries | Akhilesh At Ram Mandir: 1990 Kar Sevak Firing Row Returns \| BJP Demands Apology \| Raw Report | militarized: battle |
+| News18 | Network18 / Reliance Industries | 49-Gram Gold Biscuit, Two Coins: What Akhilesh Yadav, Dimple Donated At Ayodhya Ram Temple | — |
+| News18 | Network18 / Reliance Industries | ‘Lord Ram Won't Allow Chadhawa Chori Again’: Akhilesh Yadav Taunts BJP After Offering Dakshina At Ayodhya Temple | minimizing: just |
+| News18 | Network18 / Reliance Industries | 'Utterly Reprehensible': Akhilesh Accuses BJP Workers Of Vandalising SP Ayodhya Candidate's Vehicles | — |
+| News18 | Network18 / Reliance Industries | Akhilesh Yadav’s Ayodhya Visit: Can It Change UP Polls 2027 Political Math? \| The 5 PM Brief | — |
+| News18 | Network18 / Reliance Industries | 'Lord Ram Has Fixed EVM For Us': Akhilesh Yadav Hopes For Ayodhya-Like Verdict In UP Polls | — |
+| News18 | Network18 / Reliance Industries | Akhilesh Yadav Condemns Violence After Ayodhya Convoy Attack, Political Row Deepens \| News18 | — |
+| News18 | Network18 / Reliance Industries | Akhilesh Yadav at Ram Mandir: First Darshan Pictures with Dimple Yadav Go Viral \| Ayodhya \| News18 | — |
+| Scroll.in | Scroll Media (independent) | SP chief Akhilesh Yadav’s convoy vandalised during Ayodhya Ram temple visit | — |
 
-## After Ladakh Win, NC-Congress Step Up Pressure On Centre Over Statehood Promise; BJP Reacts
-Covered by 2 outlets · framing divergence 0.3
-- Reaction vocabulary present: demands
+## ‘Why show Army in bad shape?’ SC refuses to stay HC order barring ‘Maatrubhumi’ film song
+Covered by 3 outlets · framing divergence 0.0
 
-**Consequences (as reported — what started, not who arranged it):**
-- protest — first seen 2026-10-25T02:20, reported by Hindustan Times, Scroll.in
-- demand — first seen 2026-10-25T02:20, reported by Hindustan Times, The Hindu
-
-| Outlet | Owner | Headline | Loaded terms |
-|---|---|---|---|
-| The Hindu | Kasturi & Sons (The Hindu Group) | Ladakh MP Haneefa, BJP leader Gyalson welcome Ladakh elections; J&K CM says ‘verdict against Centre’s false promises’ | minimizing: merely |
-| News18 | Network18 / Reliance Industries | After Ladakh Win, NC-Congress Step Up Pressure On Centre Over Statehood Promise; BJP Reacts | — |
-
-## Unequal access to PMJAY benefits
-Covered by 2 outlets · framing divergence 0.0
-- Reaction vocabulary present: petition
+**Factual record** (corroboration-tiered — agreement is a weight, not verified truth):
+- `reported` 2026-12-07T15:30 — salman khan s _(Hindustan Times, LiveMint)_
 
 **Consequences (as reported — what started, not who arranged it):**
 - protested — first seen 2026-08-24T14:09, reported by The Hindu
@@ -365,41 +392,131 @@ Covered by 2 outlets · framing divergence 0.0
 
 | Outlet | Owner | Headline | Loaded terms |
 |---|---|---|---|
-| The Hindu | Kasturi & Sons (The Hindu Group) | Unequal access to PMJAY benefits | — |
-| Telangana Today | Telangana Publications | Cancer patient moves Calcutta High Court after SIR deletion blocks health benefits | — |
+| Hindustan Times | HT Media (Birla family) | Eetha box office collection day 5: Shraddha Kapoor film shows spike even on a weekday and crosses  ₹40 crore | — |
+| Hindustan Times | HT Media (Birla family) | Maatrubhumi box office collection day 5: Salman Khan's film continues to struggle, crosses  ₹26 crore | — |
+| LiveMint | HT Media (Birla family) | Maatrubhumi row: Why Supreme Court refused to interfere in HC order banning screening of Salman Khan's 'Madirapan' song | — |
+| Scroll.in | Scroll Media (independent) | ‘Why show Army in bad shape?’ SC refuses to stay HC order barring ‘Maatrubhumi’ film song | — |
 
-## Industrial tariff expected to reduce in next 2-3 months: power minister
+## Trump says shutdown would halt Ukraine aid
+Covered by 3 outlets · framing divergence 0.0
+
+**Consequences (as reported — what started, not who arranged it):**
+- boycotting — first seen 2026-08-25T06:39, reported by LiveMint
+- demand — first seen 2026-08-30T19:35, reported by LiveMint, Times of India, Hindustan Times, Scroll.in
+- rally — first seen 2026-09-09T01:07, reported by The Hindu, Al Jazeera (South Asia), Dawn (Pakistan), LiveMint, Hindustan Times
+- march — first seen 2026-09-15T14:15, reported by LiveMint
+- campaign — first seen 2026-09-17T06:12, reported by Telangana Today, LiveMint, Times of India, Dawn (Pakistan), NDTV, Hindustan Times, Al Jazeera (South Asia)
+- protest — first seen 2026-09-17T13:39, reported by Al Jazeera (South Asia), Scroll.in, LiveMint
+- boycott — first seen 2026-09-22T05:27, reported by Scroll.in
+- backlash — first seen 2026-10-12T17:16, reported by LiveMint, Al Jazeera (South Asia)
+- strike — first seen 2026-10-19T03:55, reported by LiveMint, Al Jazeera (South Asia), Telangana Today
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| LiveMint | HT Media (Birla family) | Trump says he will respond ‘unhappily’ if Fed raises rates, warns troop, Ukraine aid cuts if US government shuts down | — |
+| Telangana Today | Telangana Publications | Trump says shutdown would halt Ukraine aid | — |
+| Al Jazeera (South Asia) | Al Jazeera Media Network (Qatar state-funded) | Zelenskyy says he hopes US will not suspend aid to Ukraine | — |
+
+## 10-year-old girl raped, murdered in Pune; three arrested
+Covered by 2 outlets · framing divergence 0.0
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| The Hindu | Kasturi & Sons (The Hindu Group) | 10-year-old girl raped, murdered in Pune; three arrested | — |
+| Scroll.in | Scroll Media (independent) | Goa: Minor French girl allegedly raped by hotel staffer, FIR filed | — |
+
+## Nearly 6.5 lakh houses registered in CURE in past 7 years; only 1 lakh are below 1,000 sq. ft.
+Covered by 2 outlets · framing divergence 0.3
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| The Hindu | Kasturi & Sons (The Hindu Group) | Nearly 6.5 lakh houses registered in CURE in past 7 years; only 1 lakh are below 1,000 sq. ft. | minimizing: only |
+| Onmanorama (Kerala) | Malayala Manorama Group (Kandathil family) | Malappuram shop loses ₹10 lakh to cyber fraud; PNB told to refund money with ₹1 lakh compensation | — |
+
+## Shame current players don’t play in front of big crowds: Waugh
+Covered by 2 outlets · framing divergence 0.0
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| The Hindu | Kasturi & Sons (The Hindu Group) | Shame current players don’t play in front of big crowds: Waugh | — |
+| Hindustan Times | HT Media (Birla family) | Sandpaper Gate: Steve Waugh says not good for Baggy Green’s reputation | — |
+
+## ODI World Cup is the real one for me, says Rohit Sharma
 Covered by 2 outlets · framing divergence 0.0
 
 **Consequences (as reported — what started, not who arranged it):**
-- protest — first seen 2026-09-12T13:17, reported by Telangana Today, News18, Onmanorama (Kerala), Times of India, LiveMint
-- rasta roko — first seen 2026-09-12T14:43, reported by Telangana Today
-- dharna — first seen 2026-10-08T18:29, reported by Telangana Today
-- protesting — first seen 2026-10-08T15:49, reported by Telangana Today
-- demand — first seen 2026-10-15T16:32, reported by The Hindu, Onmanorama (Kerala)
-- petitioned — first seen 2026-10-15T17:02, reported by Onmanorama (Kerala)
-- strike — first seen 2026-10-16T19:29, reported by Telangana Today, The Hindu, Hindustan Times, LiveMint, NDTV, News18
-- march — first seen 2026-11-14T12:15, reported by Hindustan Times
+- campaign — first seen 2026-08-29T05:29, reported by Hindustan Times, Telangana Today
+- strike — first seen 2026-08-30T18:22, reported by The Hindu
+- rally — first seen 2026-09-01T15:57, reported by Al Jazeera (South Asia)
+- march — first seen 2026-12-04T20:19, reported by Al Jazeera (South Asia)
 
 | Outlet | Owner | Headline | Loaded terms |
 |---|---|---|---|
-| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | TNERC hikes power tariff by 3.48% for 2026-27; State to absorb ₹1,054 crore cost to spare consumers | — |
-| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | Industrial tariff expected to reduce in next 2-3 months: power minister | — |
+| The Hindu | Kasturi & Sons (The Hindu Group) | ODI World Cup is the real one for me, says Rohit Sharma | — |
+| Hindustan Times | HT Media (Birla family) | More opening options are healthy for Indian cricket, says Rohit Sharma | — |
 
-## Bharat Forge consortium outbids Tata by 10%, bags ₹15,000-cr AMCA fighter jet deal
+## Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns
+Covered by 2 outlets · framing divergence 0.3
+
+**Consequences (as reported — what started, not who arranged it):**
+- campaign — first seen 2026-08-28T02:34, reported by Al Jazeera (South Asia)
+- march — first seen 2026-09-09T08:26, reported by Al Jazeera (South Asia), Dawn (Pakistan)
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| The Hindu | Kasturi & Sons (The Hindu Group) | WHO warns of Ebola flare-up in parts of eastern Congo after fighting | alarmist: surge |
+| Al Jazeera (South Asia) | Al Jazeera Media Network (Qatar state-funded) | Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns | — |
+
+## E-rickshaws still run on 11 banned Lko routes; enforcement gap exposed
 Covered by 2 outlets · framing divergence 0.0
 
 | Outlet | Owner | Headline | Loaded terms |
 |---|---|---|---|
-| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | Bharat Forge consortium outbids Tata by 10%, bags ₹15,000-cr AMCA fighter jet deal | — |
-| News18 | Network18 / Reliance Industries | Bharat Forge-Led Consortium Wins Mega AMCA Project To Build India's 5th-Gen Fighter Jet | — |
+| The Hindu | Kasturi & Sons (The Hindu Group) | Around 120 bike taxis seized in Bengaluru as transport department steps up enforcement | — |
+| Hindustan Times | HT Media (Birla family) | E-rickshaws still run on 11 banned Lko routes; enforcement gap exposed | — |
 
-## India targets $2 trillion exports in next 5 years: Commerce Secretary Rajesh Agrawal
+## UN Security Council condemns Reko Diq attack as ‘heinous and cowardly’
+Covered by 2 outlets · framing divergence 0.0
+- Reaction vocabulary present: strike
+
+**Factual record** (corroboration-tiered — agreement is a weight, not verified truth):
+- `corroborated` 2026-12-08T05:07 — terrorist military action _(Dawn (Pakistan), The Hindu)_
+- `corroborated` 2026-12-08T15:38 — more than three dozen armed group members including _(Dawn (Pakistan), The Hindu)_
+- `corroborated` 2026-12-08T15:38 — linked to planning and orchestration of the _(Dawn (Pakistan), The Hindu)_
+
+**Consequences (as reported — what started, not who arranged it):**
+- strike — first seen 2026-09-05T09:56, reported by The Hindu, NDTV, Dawn (Pakistan), Hindustan Times
+- campaign — first seen 2026-09-20T10:15, reported by Times of India, Telangana Today
+- protest — first seen 2026-10-03T17:25, reported by The Hindu, Dawn (Pakistan), LiveMint, Times of India
+- march — first seen 2026-10-28T18:00, reported by LiveMint
+- rally — first seen 2026-11-04T14:56, reported by News18, Scroll.in
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| The Hindu | Kasturi & Sons (The Hindu Group) | Over three dozen terrorists killed in strike on terror camp in Afghanistan: Pakistan | — |
+| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | 4 soldiers martyred in exchange of fire with terrorists along Pak-Afghan border in Kurram: ISPR | — |
+| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | Pakistan airstrike in Afghanistan kills dozens of terrorists, including high-value targets ‘linked’ to Reko Diq attack | — |
+| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | Pakistan expects world support in fight against terrorism, PM tells federal cabinet after Reko Diq attack | — |
+| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | UN Security Council condemns Reko Diq attack as ‘heinous and cowardly’ | — |
+
+## Two trains to skip stoppage at Ahmedabad
+Covered by 2 outlets · framing divergence 0.0
+
+**Consequences (as reported — what started, not who arranged it):**
+- demand — first seen 2026-11-01T20:24, reported by Times of India
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| The Hindu | Kasturi & Sons (The Hindu Group) | Two trains to skip stoppage at Ahmedabad | — |
+| News18 | Network18 / Reliance Industries | Mumbai-Ahmedabad Bullet Train: 7 Accessibility Features Planned for Divyangjan | — |
+
+## India allows refiners to use Chinese ships for Gulf oil, gas imports
 Covered by 2 outlets · framing divergence 0.0
 
 **Factual record** (corroboration-tiered — agreement is a weight, not verified truth):
-- `corroborated` 2026-12-07T16:17 — next 18 months piyush goyal _(Business Line (The Hindu), LiveMint)_
-- `discrepancy` “…trillion exports” — LiveMint: 1, Business Line (The Hindu): 2
+- `reported` 2026-12-08T15:02 — from countries sharing a land border with india _(Business Line (The Hindu), The Hindu)_
+- `reported` 2026-12-08T15:02 — that required indian companies to _(Business Line (The Hindu), The Hindu)_
+- `reported` 2026-12-08T15:02 — india allows refiners to use _(Business Line (The Hindu), The Hindu)_
 
 **Consequences (as reported — what started, not who arranged it):**
 - protest — first seen 2026-07-22T14:59, reported by Al Jazeera (South Asia), The Hindu, Scroll.in, BBC (India desk), Telangana Today, Hindustan Times, News18, Dawn (Pakistan), Business Line (The Hindu), LiveMint
@@ -413,53 +530,25 @@ Covered by 2 outlets · framing divergence 0.0
 - demand — first seen 2026-09-24T15:05, reported by News18, Scroll.in, Business Line (The Hindu)
 - dharna — first seen 2026-09-24T16:56, reported by News18
 - petitioning — first seen 2026-10-01T03:30, reported by Scroll.in
-- rally — first seen 2026-10-17T13:11, reported by NDTV, Hindustan Times, News18, LiveMint
+- rally — first seen 2026-10-17T13:11, reported by NDTV, Hindustan Times, News18, LiveMint, Times of India
 - petition — first seen 2026-10-30T09:21, reported by Scroll.in
 - boycott — first seen 2026-11-19T11:51, reported by Scroll.in
 - protested — first seen 2026-11-21T10:40, reported by LiveMint
 
 | Outlet | Owner | Headline | Loaded terms |
 |---|---|---|---|
-| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | India's FTA network to cover economies accounting for $85 trillion GDP in next 18 months: Piyush Goyal | — |
-| LiveMint | HT Media (Birla family) | India eyes FTAs covering $85 trillion in global GDP over next 18 months: Piyush Goyal | — |
-| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | India targets $2 trillion exports in next 5 years: Commerce Secretary Rajesh Agrawal | — |
+| The Hindu | Kasturi & Sons (The Hindu Group) | India allows refiners to use Chinese ships for Gulf oil, gas imports | — |
+| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | India allows refiners to use China, Hong Kong vessels to import oil, gas | — |
 
-## Editorial. Quantum challenge
+## DYFI seeks judicial probe into autorickshaw driver’s suicide, arrest of BJP MLA
 Covered by 2 outlets · framing divergence 0.0
 
 | Outlet | Owner | Headline | Loaded terms |
 |---|---|---|---|
-| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | Editorial. Quantum challenge | — |
-| Hindustan Times | HT Media (Birla family) | With AI breaking encryption, the world races against time | — |
+| The Hindu | Kasturi & Sons (The Hindu Group) | DYFI seeks judicial probe into autorickshaw driver’s suicide, arrest of BJP MLA | — |
+| The News Minute | Spunklane Media (independent) | From abetment of suicide to murder: 4 Karnataka BJP MLAs face serious allegations in a week | — |
 
-## Tata Sons eyes stake sale by group firms for IPO
-Covered by 2 outlets · framing divergence 0.0
-
-**Consequences (as reported — what started, not who arranged it):**
-- demand — first seen 2026-11-02T15:24, reported by LiveMint
-- backlash — first seen 2026-11-27T07:07, reported by Business Line (The Hindu)
-
-| Outlet | Owner | Headline | Loaded terms |
-|---|---|---|---|
-| Times of India | Bennett, Coleman & Co. (Times Group) | Tata Sons eyes stake sale by group firms for IPO | — |
-| NDTV | Adani Group (AMG Media Networks) | Six Stocks To Buy Today, December 8: TCS, Tata Elxsi, Bank Of Baroda, And More | — |
-
-## Was Delhi pollution data during Diwali misleading?
-Covered by 2 outlets · framing divergence 0.0
-
-**Consequences (as reported — what started, not who arranged it):**
-- protest — first seen 2026-10-12T06:30, reported by Scroll.in, Dawn (Pakistan), Al Jazeera (South Asia)
-- petition — first seen 2026-10-29T12:06, reported by Scroll.in
-- backlash — first seen 2026-11-06T18:38, reported by Dawn (Pakistan)
-- strike — first seen 2026-11-08T13:03, reported by Business Line (The Hindu)
-- rally — first seen 2026-11-22T17:54, reported by The Hindu
-
-| Outlet | Owner | Headline | Loaded terms |
-|---|---|---|---|
-| LiveMint | HT Media (Birla family) | Govt preparing SOPs to secure official data on laptops retained by officers | — |
-| BBC (India desk) | BBC (UK public corporation) | Was Delhi pollution data during Diwali misleading? | — |
-
-## Mumbai’s iconic Leopold Cafe licence suspended after customer spots rat inside
+## Editorial. Food for thought
 Covered by 2 outlets · framing divergence 0.0
 
 **Consequences (as reported — what started, not who arranged it):**
@@ -470,76 +559,298 @@ Covered by 2 outlets · framing divergence 0.0
 
 | Outlet | Owner | Headline | Loaded terms |
 |---|---|---|---|
-| LiveMint | HT Media (Birla family) | Mumbai's 155-year-old Leopold Cafe faces suspension of licence after hygiene violations: Report – here's what happened | — |
-| Scroll.in | Scroll Media (independent) | Mumbai’s iconic Leopold Cafe licence suspended after customer spots rat inside | — |
+| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | Household inflation expectations for next three months rise to 10%, RBI survey shows | — |
+| BBC (India desk) | BBC (UK public corporation) | The rising cost of putting food on the table in India | — |
+| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | Editorial. Food for thought | — |
 
-## Govt raises petrol price by Rs2 per litre, keeps diesel price unchanged
+## Singareni secures Koyagudem-3 coal block in Centre’s auction
 Covered by 2 outlets · framing divergence 0.0
 
 **Consequences (as reported — what started, not who arranged it):**
-- rally — first seen 2026-08-26T10:54, reported by Business Line (The Hindu)
-- strike — first seen 2026-08-29T06:32, reported by Business Line (The Hindu), LiveMint, The Hindu, Al Jazeera (South Asia), Dawn (Pakistan)
-- march — first seen 2026-09-14T16:46, reported by Dawn (Pakistan), Business Line (The Hindu), LiveMint, Times of India
-- protest — first seen 2026-09-19T08:20, reported by Dawn (Pakistan), News18
-- backlash — first seen 2026-11-04T10:53, reported by News18
+- strike — first seen 2026-11-12T15:30, reported by Telangana Today
 
 | Outlet | Owner | Headline | Loaded terms |
 |---|---|---|---|
-| LiveMint | HT Media (Birla family) | Petrol, diesel prices on December 7: Check how much fuel costs in New Delhi, Mumbai, Bengaluru \| Full list | — |
-| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | Govt raises petrol price by Rs2 per litre, keeps diesel price unchanged | — |
+| Business Line (The Hindu) | Kasturi & Sons (The Hindu Group) | SCCL, Jindal Power secure blocks in 16th round of commercial coal mine auctions | — |
+| Telangana Today | Telangana Publications | Singareni secures Koyagudem-3 coal block in Centre’s auction | — |
 
-## Trial begins for US soldier in Maduro betting scandal
+## Woman, husband accused of honey-trapping Jhunjhunu man, extorting ₹8.29L
 Covered by 2 outlets · framing divergence 0.0
 
 | Outlet | Owner | Headline | Loaded terms |
 |---|---|---|---|
-| NDTV | Adani Group (AMG Media Networks) | US Soldier Accused Of Betting On Venezuela's Maduro Capture Faces Trial | — |
-| Al Jazeera (South Asia) | Al Jazeera Media Network (Qatar state-funded) | Trial begins for US soldier in Maduro betting scandal | — |
+| Times of India | Bennett, Coleman & Co. (Times Group) | Woman, husband accused of honey-trapping Jhunjhunu man, extorting ₹8.29L | — |
+| News18 | Network18 / Reliance Industries | Maharashtra Woman Throws 5-Year-Old Son Into Well After Husband Refuses To Buy Her Phone, Detained | — |
+| Times of India | Bennett, Coleman & Co. (Times Group) | A British woman was ordered to pay her former husband £440,000 following their divorce; she discovered evidence of hidden wealth on two computer drives, and appeals judges have upheld the reversal of the payment order | — |
+| Times of India | Bennett, Coleman & Co. (Times Group) | A Florida man represented himself in an appeal against his divorce judgment and cited a case he could not verify; judges have now upheld the divorce and ordered him to pay his ex-wife’s appellate legal fees as a sanction | — |
 
-## Minor driving car hits bike, drags rider before fleeing in Kollam; cops book owner
-Covered by 2 outlets · framing divergence 0.2
+## Ladakh: Congress sweeps hill council, municipal committee polls
+Covered by 2 outlets · framing divergence 0.0
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| Hindustan Times | HT Media (Birla family) | Six new hill council chiefs added to Ladakh LG’s advisory council | — |
+| Scroll.in | Scroll Media (independent) | Ladakh: Congress sweeps hill council, municipal committee polls | — |
+
+## Two farmers killed as tractor rams motorcycle in Basar
+Covered by 2 outlets · framing divergence 0.0
+
+**Consequences (as reported — what started, not who arranged it):**
+- protest — first seen 2026-07-22T14:59, reported by Hindustan Times, Dawn (Pakistan), Telangana Today, News18, Scroll.in, The Hindu, BBC (India desk), Times of India, NDTV, Al Jazeera (South Asia), LiveMint, Business Line (The Hindu), The News Minute, Onmanorama (Kerala)
+- petition — first seen 2026-08-26T23:30, reported by News18, Dawn (Pakistan), LiveMint, Onmanorama (Kerala), Telangana Today, The Hindu, Scroll.in, Times of India, Deccan Chronicle
+- campaign — first seen 2026-09-06T09:43, reported by Hindustan Times, News18, Times of India, Dawn (Pakistan)
+- rasta roko — first seen 2026-09-07T08:49, reported by Telangana Today
+- demand — first seen 2026-09-08T15:58, reported by Telangana Today, Times of India, News18, The Hindu, Scroll.in
+- protested — first seen 2026-09-14T08:45, reported by Telangana Today, Onmanorama (Kerala), The Hindu
+- rallying — first seen 2026-09-18T15:45, reported by Al Jazeera (South Asia)
+- protesting — first seen 2026-09-19T13:05, reported by Hindustan Times, Business Line (The Hindu), BBC (India desk), The Hindu, News18, Telangana Today
+- march — first seen 2026-09-23T15:14, reported by Hindustan Times, Times of India, Dawn (Pakistan), Scroll.in, Business Line (The Hindu), News18, The Hindu, Onmanorama (Kerala), Telangana Today
+- strike — first seen 2026-09-27T10:28, reported by The Hindu, Dawn (Pakistan), LiveMint, News18, Times of India, Al Jazeera (South Asia), Onmanorama (Kerala), Telangana Today
+- backlash — first seen 2026-10-03T07:42, reported by News18
+- marched — first seen 2026-10-03T12:50, reported by Scroll.in, The Hindu
+- rally — first seen 2026-10-03T15:33, reported by Telangana Today, News18, LiveMint
+- marche — first seen 2026-10-23T16:13, reported by The Hindu
+- boycott — first seen 2026-11-19T11:51, reported by Scroll.in
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| Hindustan Times | HT Media (Birla family) | Haryana: 2 killed as private bus collides with motorcycle near Jind | — |
+| Telangana Today | Telangana Publications | Two farmers killed as tractor rams motorcycle in Basar | — |
+
+## Trump Waives Off Netanyahu's Call In Big Snub? What White House Said
+Covered by 2 outlets · framing divergence 0.3
+
+**Consequences (as reported — what started, not who arranged it):**
+- strike — first seen 2026-09-06T09:15, reported by Al Jazeera (South Asia), The Hindu, Hindustan Times, Dawn (Pakistan), LiveMint
+- campaign — first seen 2026-09-17T04:07, reported by The Hindu, LiveMint, Dawn (Pakistan), Al Jazeera (South Asia), Hindustan Times, Scroll.in
+- protest — first seen 2026-09-22T14:16, reported by Telangana Today, Al Jazeera (South Asia), News18
+- demand — first seen 2026-10-14T15:49, reported by Al Jazeera (South Asia), News18
+- rally — first seen 2026-11-01T02:05, reported by Al Jazeera (South Asia)
+- march — first seen 2026-11-08T17:49, reported by The Hindu, Times of India
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| Hindustan Times | HT Media (Birla family) | Eisenkot's party accuses Netanyahu camp of harassing lawmakers and their families | — |
+| NDTV | Adani Group (AMG Media Networks) | Trump Waives Off Netanyahu's Call In Big Snub? What White House Said | minimizing: alleged |
+
+## India wants a bigger parliament – but who wins, who loses?
+Covered by 2 outlets · framing divergence 0.0
+
+**Consequences (as reported — what started, not who arranged it):**
+- protest — first seen 2026-07-22T14:59, reported by Al Jazeera (South Asia), The Hindu, Scroll.in, BBC (India desk), Telangana Today, Hindustan Times, News18, Dawn (Pakistan), Business Line (The Hindu), LiveMint
+- campaign — first seen 2026-09-07T19:01, reported by News18, NDTV, Telangana Today, The Hindu, LiveMint, Scroll.in, Dawn (Pakistan), Hindustan Times, Onmanorama (Kerala)
+- marched — first seen 2026-09-10T18:36, reported by NDTV
+- strike — first seen 2026-09-13T04:09, reported by Times of India, The Hindu, Business Line (The Hindu), LiveMint, News18, Telangana Today, Al Jazeera (South Asia), Hindustan Times, NDTV, Dawn (Pakistan)
+- march — first seen 2026-09-19T14:21, reported by Business Line (The Hindu), Scroll.in, Hindustan Times, News18, The Hindu, LiveMint, Telangana Today
+- protesting — first seen 2026-09-21T10:41, reported by Telangana Today, BBC (India desk)
+- gherao — first seen 2026-09-23T10:35, reported by Hindustan Times
+- backlash — first seen 2026-09-24T10:41, reported by LiveMint, News18, BBC (India desk)
+- demand — first seen 2026-09-24T15:05, reported by News18, Scroll.in, Business Line (The Hindu)
+- dharna — first seen 2026-09-24T16:56, reported by News18
+- petitioning — first seen 2026-10-01T03:30, reported by Scroll.in
+- rally — first seen 2026-10-17T13:11, reported by NDTV, Hindustan Times, News18, LiveMint, Times of India
+- petition — first seen 2026-10-30T09:21, reported by Scroll.in
+- boycott — first seen 2026-11-19T11:51, reported by Scroll.in
+- protested — first seen 2026-11-21T10:40, reported by LiveMint
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| Hindustan Times | HT Media (Birla family) | Women’s Test: Experienced India take on South Africa in one-off Test | — |
+| BBC (India desk) | BBC (UK public corporation) | India wants a bigger parliament – but who wins, who loses? | — |
+| BBC (India desk) | BBC (UK public corporation) | India could get a bigger parliament - but will that make democracy stronger? | — |
+
+## Lucknow’s AQI drops to 78, lowest in a month
+Covered by 2 outlets · framing divergence 0.0
+
+**Consequences (as reported — what started, not who arranged it):**
+- strike — first seen 2026-09-24T06:29, reported by Al Jazeera (South Asia), Dawn (Pakistan)
+- demand — first seen 2026-10-20T13:14, reported by Business Line (The Hindu)
+- protesting — first seen 2026-11-03T11:15, reported by Scroll.in
+- protest — first seen 2026-11-03T13:43, reported by Times of India
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| Hindustan Times | HT Media (Birla family) | Lucknow’s AQI drops to 78, lowest in a month | — |
+| LiveMint | HT Media (Birla family) | Delhi records cleaner air than major coastal regions like Mumbai, Chennai, Visakhapatnam: What the AQI data shows | — |
+| LiveMint | HT Media (Birla family) | Delhi AQI today: Air quality still severe at 203; sunny afternoon likely, check weather forecast | — |
+
+## France’s Macron announces major nuclear energy expansion
+Covered by 2 outlets · framing divergence 0.0
+
+**Consequences (as reported — what started, not who arranged it):**
+- strike — first seen 2026-09-18T19:21, reported by Hindustan Times
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| LiveMint | HT Media (Birla family) | Can fast-neutron tech help meet India’s 100 GW target by 2047 as India-Russia in talks for next-gen nuclear reactors | — |
+| Al Jazeera (South Asia) | Al Jazeera Media Network (Qatar state-funded) | France’s Macron announces major nuclear energy expansion | — |
+
+## A Helicopter Dropped The Bait In A Rs 150-Crore Fake India-US Defence Deal
+Covered by 2 outlets · framing divergence 0.3
+
+**Consequences (as reported — what started, not who arranged it):**
+- protest — first seen 2026-10-18T07:44, reported by News18, Telangana Today
+- march — first seen 2026-10-23T16:17, reported by Business Line (The Hindu), LiveMint, NDTV, Times of India
+- rally — first seen 2026-10-30T11:12, reported by Hindustan Times
+- strike — first seen 2026-11-29T05:37, reported by The News Minute
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| NDTV | Adani Group (AMG Media Networks) | A Helicopter Dropped The Bait In A Rs 150-Crore Fake India-US Defence Deal | minimizing: alleged |
+| Telangana Today | Telangana Publications | Hyderabad defence startup Apollyon Dynamics raises Rs. 3 crore from Tonbo, HBL | — |
+
+## 'Bunty Chor' Flashback: Delhi Police Bust Interstate Car Theft Gang
+Covered by 2 outlets · framing divergence 0.0
+
+**Consequences (as reported — what started, not who arranged it):**
+- protest — first seen 2026-07-22T14:59, reported by Hindustan Times, Dawn (Pakistan), Telangana Today, News18, Scroll.in, The Hindu, BBC (India desk), Times of India, NDTV, Al Jazeera (South Asia), LiveMint, Business Line (The Hindu), The News Minute, Onmanorama (Kerala)
+- petition — first seen 2026-08-26T23:30, reported by News18, Dawn (Pakistan), LiveMint, Onmanorama (Kerala), Telangana Today, The Hindu, Scroll.in, Times of India, Deccan Chronicle
+- campaign — first seen 2026-09-06T09:43, reported by Hindustan Times, News18, Times of India, Dawn (Pakistan)
+- rasta roko — first seen 2026-09-07T08:49, reported by Telangana Today
+- demand — first seen 2026-09-08T15:58, reported by Telangana Today, Times of India, News18, The Hindu, Scroll.in
+- protested — first seen 2026-09-14T08:45, reported by Telangana Today, Onmanorama (Kerala), The Hindu
+- rallying — first seen 2026-09-18T15:45, reported by Al Jazeera (South Asia)
+- protesting — first seen 2026-09-19T13:05, reported by Hindustan Times, Business Line (The Hindu), BBC (India desk), The Hindu, News18, Telangana Today
+- march — first seen 2026-09-23T15:14, reported by Hindustan Times, Times of India, Dawn (Pakistan), Scroll.in, Business Line (The Hindu), News18, The Hindu, Onmanorama (Kerala), Telangana Today
+- strike — first seen 2026-09-27T10:28, reported by The Hindu, Dawn (Pakistan), LiveMint, News18, Times of India, Al Jazeera (South Asia), Onmanorama (Kerala), Telangana Today
+- backlash — first seen 2026-10-03T07:42, reported by News18
+- marched — first seen 2026-10-03T12:50, reported by Scroll.in, The Hindu
+- rally — first seen 2026-10-03T15:33, reported by Telangana Today, News18, LiveMint
+- marche — first seen 2026-10-23T16:13, reported by The Hindu
+- boycott — first seen 2026-11-19T11:51, reported by Scroll.in
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| NDTV | Adani Group (AMG Media Networks) | 'Bunty Chor' Flashback: Delhi Police Bust Interstate Car Theft Gang | — |
+| Telangana Today | Telangana Publications | Telangana EAGLE Force busts interstate cocaine network, arrests accused in Goa | — |
+
+## National Herald case: Trial against Rahul, Sonia Gandhi to resume
+Covered by 2 outlets · framing divergence 0.0
 
 **Factual record** (corroboration-tiered — agreement is a weight, not verified truth):
-- `corroborated` 2026-12-07T11:53 — a car allegedly driven by a 17-year-old _(News18, Onmanorama (Kerala))_
+- `corroborated` 2026-12-08T12:19 — national herald case _(News18, Scroll.in)_
 
 **Consequences (as reported — what started, not who arranged it):**
-- protest — first seen 2026-10-25T18:03, reported by Onmanorama (Kerala), Times of India
+- campaign — first seen 2026-08-25T05:58, reported by News18, Telangana Today, The Hindu, Hindustan Times, NDTV
+- boycotted — first seen 2026-08-25T07:43, reported by News18
+- demand — first seen 2026-08-29T09:45, reported by News18, Scroll.in, The Hindu, Times of India, The News Minute, Telangana Today
+- rally — first seen 2026-08-30T09:28, reported by The Hindu, News18, Scroll.in, Telangana Today, Hindustan Times
+- protest — first seen 2026-08-30T08:04, reported by News18, Telangana Today, Business Line (The Hindu), Scroll.in
+- march — first seen 2026-09-01T13:28, reported by Scroll.in, BBC (India desk), Business Line (The Hindu)
+- dharna — first seen 2026-09-02T13:45, reported by Telangana Today
+- petition — first seen 2026-09-03T17:03, reported by News18, The Hindu, Scroll.in, Times of India
+- backlash — first seen 2026-09-10T14:34, reported by News18, Business Line (The Hindu), Telangana Today
+- marche — first seen 2026-10-14T11:04, reported by The News Minute
 
 | Outlet | Owner | Headline | Loaded terms |
 |---|---|---|---|
-| News18 | Network18 / Reliance Industries | Kerala Shocker: 17-Year-Old's Car Hits Two-Wheeler, Drags Victim \| CCTV Captures Horror \| News18 | alarmist: shocking |
-| Onmanorama (Kerala) | Malayala Manorama Group (Kandathil family) | Restaurant vandalised over lease row in Perumbavoor; landowner, lawyer among 14 booked | — |
-| Onmanorama (Kerala) | Malayala Manorama Group (Kandathil family) | Minor driving car hits bike, drags rider before fleeing in Kollam; cops book owner | — |
+| News18 | Network18 / Reliance Industries | National Herald Case Twist: Subramanian Swamy Drops 2021 Plea, Ending Stay On Trial Against Sonia & Rahul Gandhi | — |
+| Scroll.in | Scroll Media (independent) | National Herald case: Trial against Rahul, Sonia Gandhi to resume | — |
 
-## NCP (SP) Spokesperson Anish Gawande resigns over party’s support for delimitation bill
-Covered by 2 outlets · framing divergence 0.12
+## Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?
+Covered by 2 outlets · framing divergence 0.3
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| News18 | Network18 / Reliance Industries | SpiceJet Crisis: Govt Gives Airline More Time To Reorganise, Sets Up Cell For Passenger Complaints | alarmist: crisis |
+| BBC (India desk) | BBC (UK public corporation) | Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air? | — |
+
+## It Happens Only In Delhi: When Blue Skies Become Talk Of The Town
+Covered by 2 outlets · framing divergence 0.3
+
+**Consequences (as reported — what started, not who arranged it):**
+- strike — first seen 2026-09-24T06:29, reported by Al Jazeera (South Asia), Dawn (Pakistan)
+- demand — first seen 2026-10-20T13:14, reported by Business Line (The Hindu)
+- protesting — first seen 2026-11-03T11:15, reported by Scroll.in
+- protest — first seen 2026-11-03T13:43, reported by Times of India
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| News18 | Network18 / Reliance Industries | It Happens Only In Delhi: When Blue Skies Become Talk Of The Town | minimizing: only |
+| BBC (India desk) | BBC (UK public corporation) | The air in our city is now so toxic, we limit our three-year-old's time outside | — |
+
+## New mega library rocked by scandal over 'AI-generated books'
+Covered by 2 outlets · framing divergence 0.0
+- Reaction vocabulary present: protest
+
+**Consequences (as reported — what started, not who arranged it):**
+- protest — first seen 2026-08-23T14:05, reported by Times of India, The Hindu, News18, Al Jazeera (South Asia), Dawn (Pakistan), LiveMint, NDTV, Hindustan Times, Scroll.in, Telangana Today, Onmanorama (Kerala), The News Minute
+- strike — first seen 2026-08-23T09:51, reported by The News Minute, Telangana Today, LiveMint, The Hindu, News18, Scroll.in, Al Jazeera (South Asia), Business Line (The Hindu), Hindustan Times
+- campaign — first seen 2026-09-22T03:55, reported by The Hindu
+- march — first seen 2026-09-23T11:32, reported by News18, The Hindu, Dawn (Pakistan), Scroll.in, Telangana Today
+- protesting — first seen 2026-09-27T07:52, reported by The Hindu, Scroll.in, News18, Hindustan Times
+- protested — first seen 2026-10-02T14:52, reported by News18, Times of India, Telangana Today
+- marched — first seen 2026-10-08T12:47, reported by Dawn (Pakistan)
+- demand — first seen 2026-10-20T07:42, reported by The Hindu, LiveMint, News18, Times of India, Scroll.in
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| The News Minute | Spunklane Media (independent) | SFI students launch protest, move Kerala HC against library ban by CUK | — |
+| BBC (India desk) | BBC (UK public corporation) | New mega library rocked by scandal over 'AI-generated books' | — |
+
+## UK to ban social media for under 16s from May
+Covered by 2 outlets · framing divergence 0.0
 
 **Factual record** (corroboration-tiered — agreement is a weight, not verified truth):
-- `corroborated` 2026-12-07T12:53 — anish gawande quits ncp sp _(News18, Scroll.in)_
+- `corroborated` 2026-12-08T10:58 — uk to ban social media for _(Dawn (Pakistan), Telangana Today)_
 
 **Consequences (as reported — what started, not who arranged it):**
-- protest — first seen 2026-11-15T13:40, reported by Telangana Today
+- campaign — first seen 2026-09-10T09:33, reported by LiveMint, News18
 
 | Outlet | Owner | Headline | Loaded terms |
 |---|---|---|---|
-| News18 | Network18 / Reliance Industries | ‘Oppn Unity Has Collapsed’: Anish Gawande Quits NCP (SP) After Party Backs Delimitation Bill | — |
-| Scroll.in | Scroll Media (independent) | Rush Hour: Anish Gawande quits NCP(SP), filmmaker booked under UAPA dies in custody & more | — |
-| Scroll.in | Scroll Media (independent) | NCP (SP) Spokesperson Anish Gawande resigns over party’s support for delimitation bill | — |
-| Scroll.in | Scroll Media (independent) | NCP(SP), RJD not to be part of INDIA bloc strategy for Parliament’s Winter Session, says TMC leader | — |
-| Scroll.in | Scroll Media (independent) | Opposition accuses BJP government of ‘destroying’ parliamentary system over shortest Winter Session | minimizing: only |
+| Telangana Today | Telangana Publications | UK to ban social media for under 16s from May | — |
+| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | UK to ban social media for under-16s from May | — |
 
-## Dhaka-Delhi tensions deepen over Ganges treaty, Hasina’s return
+## AI sovereignty is an illusion
 Covered by 2 outlets · framing divergence 0.0
 
 | Outlet | Owner | Headline | Loaded terms |
 |---|---|---|---|
-| BBC (India desk) | BBC (UK public corporation) | Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind | — |
-| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | Dhaka-Delhi tensions deepen over Ganges treaty, Hasina’s return | — |
+| BBC (India desk) | BBC (UK public corporation) | The AI start-ups fixing India's broken roads and messy land records | — |
+| BBC (India desk) | BBC (UK public corporation) | Indians turn to start-ups to care for ageing parents as young become more mobile | — |
+| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | AI sovereignty is an illusion | — |
 
-## What is the new ‘Perijove’ COVID variant and where has it spread?
+## Belgian prisoner escapes after swapping clothes with daughter
 Covered by 2 outlets · framing divergence 0.0
 
 | Outlet | Owner | Headline | Loaded terms |
 |---|---|---|---|
-| Al Jazeera (South Asia) | Al Jazeera Media Network (Qatar state-funded) | What is the new ‘Perijove’ COVID variant and where has it spread? | — |
-| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | No case of new Covid-19 variant 'Perijove' detected in Pakistan so far: NIH | — |
+| Al Jazeera (South Asia) | Al Jazeera Media Network (Qatar state-funded) | Convicted murderer escapes Belgian prison dressed as her daughter | — |
+| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | Belgian prisoner escapes after swapping clothes with daughter | — |
+
+## AOC announces Senate bid, forgoing campaign for president
+Covered by 2 outlets · framing divergence 0.0
+- Reaction vocabulary present: campaign
+
+**Consequences (as reported — what started, not who arranged it):**
+- campaign — first seen 2026-10-24T06:35, reported by Hindustan Times, LiveMint, Al Jazeera (South Asia), Dawn (Pakistan)
+- rallying — first seen 2026-10-24T14:53, reported by Hindustan Times
+- rally — first seen 2026-10-24T14:53, reported by Hindustan Times, Al Jazeera (South Asia)
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| Al Jazeera (South Asia) | Al Jazeera Media Network (Qatar state-funded) | AOC announces Senate bid, forgoing campaign for president | — |
+| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | Progressive Democrat Alexandria Ocasio-Cortez launches bid to succeed Chuck Schumer in US Senate | — |
+
+## Fizz takes three in Mumbai rout
+Covered by 2 outlets · framing divergence 0.07
+- Reaction vocabulary present: march
+
+**Factual record** (corroboration-tiered — agreement is a weight, not verified truth):
+- `corroborated` 2016-05-08T14:23 — span span span class _(Dawn (Pakistan), The Daily Star (Bangladesh))_
+
+**Consequences (as reported — what started, not who arranged it):**
+- march — first seen 2026-03-16T05:04, reported by The Daily Star (Bangladesh)
+
+| Outlet | Owner | Headline | Loaded terms |
+|---|---|---|---|
+| Dawn (Pakistan) | Pakistan Herald Publications (Haroon family) | Govt cuts diesel price by Rs4 per litre, keeps petrol price unchanged | — |
+| The Daily Star (Bangladesh) | Mediaworld Ltd | Ramisa rape and murder: Sohel Rana mentions new name as charges framed | — |
+| The Daily Star (Bangladesh) | Mediaworld Ltd | Why Bangladesh must pivot to renewable energy now | — |
+| The Daily Star (Bangladesh) | Mediaworld Ltd | The forgotten art of Bengali advertising | — |
+| The Daily Star (Bangladesh) | Mediaworld Ltd | India’s top-heavy boom and the lesson for Bangladesh | — |
+| The Daily Star (Bangladesh) | Mediaworld Ltd | Doha diary: A historian amid the Iran war | militarized: war |
+| The Daily Star (Bangladesh) | Mediaworld Ltd | André Béteille: A sociologist Bangladesh should read | — |
+| The Daily Star (Bangladesh) | Mediaworld Ltd | In praise of Mymensingh’s Bangla folk ballads | — |
+| The Daily Star (Bangladesh) | Mediaworld Ltd | Fizz takes three in Mumbai rout | — |
